@@ -57,6 +57,8 @@ class EmailBatchSpider(scrapy.Spider):
 # 1. Load your CSV (using the 'r' prefix for the path)
 os.makedirs("exports")
 input_file = r'C:\Marcelino\scraper\websites.csv'
+base_name = os.path.basename(input_file)
+file_root, file_ext = os.path.splitext(base_name)
 df = pd.read_csv(input_file)
 
 # 2. Setup the Crawler Process
@@ -85,5 +87,5 @@ def format_emails(url):
 df['discovered_emails'] = df['website'].apply(format_emails)
 
 # 5. Save
-df.to_csv(r'exports\websites_with_emails.csv', index=False)
+df.to_csv(fr'exports\{file_root}_with_emails.csv', index=False)
 print("\n✅ Extraction complete!")
