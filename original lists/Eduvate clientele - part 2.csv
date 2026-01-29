@@ -1,0 +1,501 @@
+URN,LA (code),LA (name),EstablishmentNumber,EstablishmentName,TypeOfEstablishment (name),PhaseOfEducation (name),OfficialSixthForm (name),SchoolCapacity,NumberOfPupils,Street,Town,Postcode,TelephoneNum,website
+131690,206,Islington,4325,Arts and Media School Islington,Foundation school,Secondary,Does not have a sixth form,780,595,Turle Road,London,N4 3LS,02072815511,www.artsandmedia.islington.sch.uk
+131726,354,Rochdale,4801,Holy Family Roman Catholic and Church of England College,Voluntary aided school,Secondary,Does not have a sixth form,750,763,Pot Hall,Heywood,OL10 2AA,01706360607,www.hfch.co.uk
+131747,210,Southwark,6907,Harris Academy Bermondsey,Academy sponsor led,Secondary,Has a sixth form,1150,835,55 Southwark Park Road,London,SE16 3TZ,02072379316,http://www.harrisbermondsey.org.uk/
+131749,370,Barnsley,6905,Barnsley Academy,Academy sponsor led,Secondary,Does not have a sixth form,900,915,Farm Road,Barnsley,S70 3DL,01226284606,http://www.barnsley-academy.org
+131752,205,Hammersmith and Fulham,6905,Ark Burlington Danes Academy,Academy sponsor led,Secondary,Has a sixth form,1200,819,Wood Lane,London,W12 0HR,02087354950,http://burlingtondanes.org/
+131757,309,Haringey,4037,Park View School,Community school,Secondary,Does not have a sixth form,1215,1041,252 West Green Road,London,N15 3QR,02088881722,www.parkview.haringey.sch.uk
+131880,352,Manchester,4770,St Peter's RC High School,Voluntary aided school,Secondary,Does not have a sixth form,1000,1035,Kirkmanshulme Lane,,M12 4WB,01612481550,http://www.stpetershigh.com/
+131895,373,Sheffield,6905,Sheffield Park Academy,Academy sponsor led,Secondary,Has a sixth form,1050,1212,Beaumont Road North,Sheffield,S2 1SN,01142392661,http://www.sheffieldpark-academy.org/
+131896,373,Sheffield,6906,Sheffield Springs Academy,Academy sponsor led,Secondary,Does not have a sixth form,1050,1047,Hurlfield Road,Sheffield,S12 2SF,01142392631,http://www.sheffieldsprings-academy.org/
+131897,315,Merton,6905,Harris Academy Merton,Academy sponsor led,Secondary,Has a sixth form,1500,1341,Wide Way,Mitcham,CR4 1BP,02086231000,http://www.harrismerton.org.uk
+132058,316,Newham,4037,Kingsford Community School,Community school,Secondary,Does not have a sixth form,1500,1500,Kingsford Way,London,E6 5JG,02074764700,http://www.kingsfordschool.org.uk/
+132256,308,Enfield,4043,Highlands School,Community school,Secondary,Has a sixth form,1589,1650,148 Worlds End Lane,London,N21 1QQ,02083701100,http://www.highlands.enfield.sch.uk/
+132711,210,Southwark,6908,Harris Girls' Academy East Dulwich,Academy sponsor led,Secondary,Has a sixth form,950,837,Homestall Road,London,SE22 0NR,02077322276,http://www.harrisdulwichgirls.org.uk/
+132727,320,Waltham Forest,6905,Walthamstow Academy,Academy sponsor led,Secondary,Has a sixth form,1150,1071,Billet Road,London,E17 5DP,02085273750,http://www.walthamstow-academy.org/
+133114,883,Thurrock,6905,The Gateway Academy,Academy sponsor led,Secondary,Does not have a sixth form,1035,1033,Marshfoot Road,Grays,RM16 4LU,01375489000,http://www.theglc-gatewayacademy.org.uk/
+133386,309,Haringey,6905,Greig City Academy,Academy sponsor led,Secondary,Has a sixth form,1200,1181,High Street,London,N8 7NU,02086090100,www.greigcityacademy.co.uk
+133405,317,Redbridge,4040,Oaks Park High School,Community school,Secondary,Has a sixth form,1830,1783,45-65 Oaks Lane,Ilford,IG2 7PQ,02085902245,http://oakspark.co.uk/
+133561,301,Barking and Dagenham,4029,Jo Richardson Community School,Community school,Secondary,Has a sixth form,1700,1686,Gale Street,Dagenham,RM9 4UN,02082706222,http://jorichardson.org.uk/
+133580,868,Windsor and Maidenhead,4084,Churchmead Church of England (VA) School,Voluntary aided school,Secondary,Has a sixth form,750,666,Priory Way,Slough,SL3 9JQ,01753211330,http://churchmead.org
+133599,204,Hackney,4318,Yesodey Hatorah Senior Girls School,Voluntary aided school,Secondary,Does not have a sixth form,400,384,Egerton Road,London,N16 6UB,02088265500,yesodeyhatorah.org
+133697,335,Walsall,6905,Walsall Academy,Academy sponsor led,Secondary,Has a sixth form,1350,1418,Lichfield Road,Walsall,WS3 3LX,01922493910,http://www.walsallacademy.com
+133724,304,Brent,4033,JFS,Voluntary aided school,Secondary,Has a sixth form,2165,2040,,Harrow,HA3 9TE,02082063100,www.jfs.brent.sch.uk
+133725,393,South Tyneside,4033,Jarrow School,Foundation school,Secondary,Does not have a sixth form,859,836,Field Terrace,Jarrow,NE32 5PR,01914283200,http://www.jarrowschool.com/
+133768,806,Middlesbrough,6905,Lift Unity City,Academy sponsor led,Secondary,Not applicable,1050,1027,Ormesby Road,Middlesbrough,TS3 8RE,01642326262,https://sites.google.com/aetinet.org/unity-city-academy/home
+134003,315,Merton,6906,St Mark's Church of England Academy,Academy sponsor led,Secondary,Has a sixth form,900,944,Acacia Road,Mitcham,CR4 1SF,02086486627,http://www.stmarks.anthemtrust.uk/
+134042,938,West Sussex,4003,Oriel High School,Community school,Secondary,Has a sixth form,1450,1478,Matthews Drive,Crawley,RH10 7XW,01293880350,http://www.oriel.w-sussex.sch.uk/
+134195,351,Bury,4005,Manchester Mesivta School,Voluntary aided school,Secondary,Has a sixth form,396,241,Beechwood,Prestwich,M25 0PH,01617731789,http://mesivta.org.uk/
+134222,210,Southwark,6905,City of London Academy (Southwark),Academy sponsor led,Secondary,Has a sixth form,1200,1576,240 Lynton Road,London,SE1 5LA,02073945100,http://www.cityacademy.co.uk/
+134223,806,Middlesbrough,6906,The King's Academy,Academy sponsor led,Secondary,Has a sixth form,1530,1416,Stainton Way,Middlesbrough,TS8 0GA,01642577577,http://www.thekingsacademy.org.uk/
+134224,352,Manchester,6905,Manchester Academy,Academy sponsor led,Secondary,Not applicable,1170,1117,Moss Lane East,Manchester,M14 4PX,01612321639,http://www.manchester-academy.org/
+134225,210,Southwark,6906,Harris Academy Peckham,Academy sponsor led,Secondary,Does not have a sixth form,900,537,112 Peckham Road,London,SE15 5DZ,02077034417,http://www.harrispeckham.org.uk/
+134226,304,Brent,6905,Harris Lowe Academy Willesden,Academy sponsor led,Secondary,Has a sixth form,1200,1120,Doyle Gardens,London,NW10 3ST,02088388700,https://www.harrislowewillesden.org.uk/
+134253,892,Nottingham,6905,Djanogly City Academy,Academy sponsor led,Secondary,Has a sixth form,750,1246,Gregory Boulevard,Nottingham,NG7 6ND,01159421300,http://www.djanogly.notts.sch.uk
+134283,357,Tameside,4006,Alder Community High School,Community school,Secondary,Does not have a sixth form,900,924,Mottram Old Road,Hyde,SK14 5NJ,01613685132,http://www.aldercommunityhighschool.org.uk/
+134311,308,Enfield,6905,Oasis Academy Enfield,Academy sponsor led,Secondary,Has a sixth form,1150,717,Kinetic Crescent,Enfield,EN3 7XH,01992655400,www.oasisacademyenfield.org
+134314,206,Islington,6905,St Mary Magdalene Academy,Academy sponsor led,All-through,Has a sixth form,1360,1554,Liverpool Road,London,N7 8PG,02076970123,www.smmacademy.org
+134369,307,Ealing,6905,Alec Reed Academy,Academy sponsor led,All-through,Has a sixth form,1895,1672,Bengarth Road,Northolt,UB5 5LQ,02088414511,http://www.alecreedacademy.co.uk
+134646,350,Bolton,4805,Ladybridge High School,Community school,Secondary,Does not have a sixth form,1140,1123,New York,Bolton,BL3 4NG,01204656569,http://www.ladybridgehigh.co.uk/
+134693,204,Hackney,6905,Mossbourne Community Academy,Academy sponsor led,Secondary,Has a sixth form,1400,1441,100 Downs Park Road,London,E5 8JY,02085255200,http://www.mca.mossbourne.org/
+134798,302,Barnet,6905,London Academy,Academy sponsor led,All-through,Has a sixth form,1870,1736,Spur Road,Edgware,HA8 8DE,02082381100,http://www.londonacademy.org.uk/
+134814,941,West Northamptonshire,6905,Northampton Academy,Academy sponsor led,Secondary,Has a sixth form,1570,1719,Wellingborough Road,Northampton,NN3 8NH,01604210017,http://www.northampton-academy.org
+134815,208,Lambeth,6905,The Elms Academy,Academy sponsor led,Secondary,Has a sixth form,875,836,Elms Road,London,SW4 9ET,02078194700,www.theelmsacademy.org.uk
+134989,888,Lancashire,4799,Pendle Vale College,Community school,Secondary,Does not have a sixth form,1050,1042,Oxford Road,Nelson,BB9 8LF,01282682240,http://www.pendlevale.lancs.sch.uk/
+134993,333,Sandwell,6905,Sandwell Academy,Academy sponsor led,Secondary,Has a sixth form,1250,1461,Halfords Lane,West Bromwich,B71 4LG,01215251700,http://www.sandwellacademy.com/
+134994,888,Lancashire,4801,Shuttleworth College,Foundation school,Secondary,Does not have a sixth form,1050,1079,Burnley Road,Burnley,BB12 8ST,01282682300,https://www.shuttleworthcollege.org/
+134996,888,Lancashire,4803,Sir John Thursby Community College,Foundation school,Secondary,Does not have a sixth form,1125,1118,Eastern Avenue,Burnley,BB10 2AT,01282682313,http://www.sirjohnthursby.lancs.sch.uk/
+135003,888,Lancashire,4806,Unity College,Foundation school,Secondary,Does not have a sixth form,1480,1416,Townley Holmes,Burnley,BB11 3DF,01282683010,http://www.unity-college.com/
+135004,312,Hillingdon,6906,Harefield School,Academy sponsor led,Secondary,Has a sixth form,1000,254,Northwood Way,Uxbridge,UB9 6ET,01895822108,http://www.hfschool.org.uk
+135007,371,Doncaster,6905,Trinity Academy,Academy sponsor led,Secondary,Has a sixth form,1470,1231,Church Balk,Doncaster,DN8 5BY,01405813000,http://www.trinity-academy.org.uk/
+135035,885,Worcestershire,4001,The Bewdley School,Foundation school,Secondary,Has a sixth form,958,964,Stourport Road,Bewdley,DY12 1BL,01299403277,www.bewdley.worcs.sch.uk
+135061,885,Worcestershire,4503,Wolverley CofE Secondary School,Voluntary controlled school,Secondary,Has a sixth form,1008,960,Blakeshall Lane,Kidderminster,DY11 5XQ,01562859800,www.wolverley.worcs.sch.uk
+135070,209,Lewisham,6906,Haberdashers' Knights Academy,Academy sponsor led,Secondary,Has a sixth form,1340,1130,Launcelot Road,Bromley,BR1 5EB,02084619240,https://www.habsknights.org.uk/
+135071,355,Salford,6905,Salford City Academy,Academy sponsor led,Secondary,Does not have a sixth form,750,891,Northfleet Road,Manchester,M30 7PQ,01617895359,http://www.salfordcity-academy.org/
+135073,209,Lewisham,6905,Haberdashers' Hatcham College,Academy sponsor led,Secondary,Has a sixth form,1440,1401,Pepys Road,London,SE14 5SF,02076529510,www.habshatcham.org.uk
+135120,831,Derby,6905,Landau Forte College,Academy sponsor led,Secondary,Has a sixth form,1125,1247,Fox Street,Derby,DE1 2LF,01332204040,http://www.landau-forte.org.uk/
+135149,894,Telford and Wrekin,6905,Madeley Academy,Academy sponsor led,Secondary,Has a sixth form,1100,1273,Castlefields Way,Telford,TF7 5FB,01952527700,www.madeleyacademy.com
+135170,333,Sandwell,6906,Shireland Collegiate Academy,Academy sponsor led,Secondary,Has a sixth form,1191,1518,Waterloo Road,Smethwick,B66 4ND,01215588086,http://www.collegiateacademy.org.uk
+135174,341,Liverpool,6907,The Belvedere Academy,Academy sponsor led,Secondary,Has a sixth form,1014,1128,17 Belvidere Road,Liverpool,L8 3TF,01517271284,www.belvedereacademy.net
+135176,812,North East Lincolnshire,6905,Oasis Academy Immingham,Academy sponsor led,Secondary,Does not have a sixth form,900,582,Pelham Road,Immingham,DN40 1JU,01469576599,http://www.oasisacademyimmingham.org/
+135209,812,North East Lincolnshire,6906,Oasis Academy Wintringham,Academy sponsor led,Secondary,Not applicable,1100,857,Weelsby Avenue,Grimsby,DN32 0AZ,01472871811,http://www.oasisacademywintringham.org/
+135234,333,Sandwell,6907,George Salter Academy,Academy sponsor led,Secondary,Has a sixth form,1370,1438,Davey Road,West Bromwich,B70 9UW,01215534665,http://www.georgesalter.com/
+135242,213,Westminster,6907,Ark King Solomon Academy,Academy sponsor led,All-through,Has a sixth form,1300,1307,Penfold Street,London,NW1 6RX,02075636900,www.kingsolomonacademy.org
+135249,306,Croydon,6905,Harris Academy South Norwood,Academy sponsor led,Secondary,Has a sixth form,1150,1018,Cumberlow Avenue,London,SE25 6AE,02084055070,http://www.harrissouthnorwood.org.uk/
+135262,356,Stockport,6905,Stockport Academy,Academy sponsor led,Secondary,Does not have a sixth form,1020,1011,Heathbank Road,Stockport,SK3 0UP,01612860330,www.stockport-academy.org
+135263,874,Peterborough,6905,Thomas Deacon Academy,Academy sponsor led,All-through,Has a sixth form,2560,2308,Queen's Gardens,Peterborough,PE1 2UW,01733426060,http://www.thomasdeaconacademy.co.uk
+135264,209,Lewisham,6907,St Matthew Academy,Academy sponsor led,All-through,Does not have a sixth form,1650,1065,St Joseph's Vale,London,SE3 0XX,02088536250,https://www.stmatthewacademy.co.uk/
+135290,886,Kent,6909,The Marsh Academy,Academy sponsor led,Secondary,Has a sixth form,1110,1017,Station Road,New Romney,TN28 8BB,01797364593,www.marshacademy.org.uk
+135294,812,North East Lincolnshire,6907,Havelock Academy,Academy sponsor led,Secondary,Has a sixth form,1100,911,Holyoake Road,Grimsby,DN32 8JH,01472602000,http://www.havelockacademy.co.uk/
+135295,803,South Gloucestershire,6906,John Cabot Academy,Academy sponsor led,Secondary,Has a sixth form,1400,1278,Woodside Road,Bristol,BS15 8BD,01179763000,http://www.cabot.ac.uk/
+135296,352,Manchester,6907,William Hulme's Grammar School,Academy sponsor led,All-through,Has a sixth form,1300,1590,Spring Bridge Road,Manchester,M16 8PR,01612262054,www.whgs-academy.org
+135297,886,Kent,6910,Sir Geoffrey Leigh Academy,Academy sponsor led,Secondary,Has a sixth form,1500,1335,Green Street Green Road,Dartford,DA1 1QE,01322620400,http://www.sirgeoffreyleighacademy.org.uk/
+135300,801,"Bristol, City of",6907,Bristol Brunel Academy,Academy sponsor led,Secondary,Has a sixth form,1160,1299,Speedwell Road,Bristol,BS15 1NU,01173772700,http://www.bba.bristol.sch.uk/
+135305,886,Kent,6911,Orion Spires,Academy sponsor led,Secondary,Has a sixth form,750,667,Bredlands Lane,Canterbury,CT2 0HD,01227710392,http://www.orionspires.org.uk
+135306,940,North Northamptonshire,6906,Corby Business Academy,Academy sponsor led,Secondary,Has a sixth form,1200,1186,Academy Way,Corby,NN17 5EB,01536303120,www.corbybusinessacademy.org
+135311,306,Croydon,6906,Harris City Academy Crystal Palace,Academy sponsor led,Secondary,Has a sixth form,1300,1162,Maberley Road,London,SE19 2JH,02087712261,http://www.harriscrystalpalace.org.uk/
+135313,354,Rochdale,6905,St Anne's Church of England Academy,Academy sponsor led,Secondary,Not applicable,900,786,Hollin Lane,Manchester,M24 6XN,01616432643,http://www.stannesacademy.org.uk/
+135314,841,Darlington,6905,St Aidan's Church of England Academy,Academy sponsor led,Secondary,Not applicable,700,594,Hundens Lane,Darlington,DL1 1LL,01325373770,http://staidansacademy.co.uk/
+135315,210,Southwark,6909,Ark Walworth Academy,Academy sponsor led,Secondary,Has a sixth form,1200,971,Shorncliffe Road,London,SE1 5UJ,02074509570,http://walworthacademy.org/
+135316,212,Wandsworth,6905,Ashcroft Technology Academy,Academy sponsor led,Secondary,Has a sixth form,1450,1511,100 West Hill,London,SW15 2UT,02088770357,http://www.atacademy.org.uk/
+135317,940,North Northamptonshire,6907,Brooke Weston Academy,Academy sponsor led,Secondary,Has a sixth form,1200,1179,Coomb Road,Great Oakley,NN18 8LA,01536396366,http://www.brookeweston.org
+135335,331,Coventry,6905,Grace Academy Coventry,Academy sponsor led,Secondary,Has a sixth form,1144,1022,Wigston Road,Coventry,CV2 2RH,02476589000,https://www.coventry.graceacademy.org.uk/
+135337,821,Luton,6905,The Chalk Hills Academy,Academy sponsor led,Secondary,Has a sixth form,1450,1614,Leagrave High St,Luton,LU4 0NE,01582884100,https://www.thechalkhillsacademy.co.uk/
+135338,821,Luton,6906,The Stockwood Park Academy,Academy sponsor led,Secondary,Has a sixth form,1450,1471,Rotheram Avenue,Luton,LU1 5PP,01582722333,https://www.thestockwoodparkacademy.co.uk/
+135364,866,Swindon,6905,Swindon Academy,Academy sponsor led,All-through,Has a sixth form,2243,1854,Beech Avenue,Swindon,SN2 1JR,01793426900,www.swindon-academy.org
+135365,931,Oxfordshire,6905,North Oxfordshire Academy,Academy sponsor led,Secondary,Has a sixth form,1150,1023,Drayton Road,Banbury,OX16 0UD,01295224300,http://www.northoxfordshire-academy.org/
+135367,380,Bradford,6906,Bradford Academy,Academy sponsor led,All-through,Has a sixth form,1891,1682,Lister Avenue,Bradford,BD4 7QS,01274256789,www.bradfordacademy.co.uk
+135371,886,Kent,6913,Cornwallis Academy,Academy sponsor led,Secondary,Has a sixth form,1825,1328,Hubbards Lane,Maidstone,ME17 4HX,01622743152,http://www.futureschoolstrust.com/
+135372,886,Kent,6912,New Line Learning Academy,Academy sponsor led,Secondary,Does not have a sixth form,1050,819,Boughton Lane,Maidstone,ME15 9QL,01622743286,https://www.newlinelearning.com/
+135389,208,Lambeth,6906,Ark Evelyn Grace Academy,Academy sponsor led,Secondary,Does not have a sixth form,1200,348,255 Shakespeare Road,London,SE24 0QN,02077379520,http://evelyngraceacademy.org/
+135423,391,Newcastle upon Tyne,6905,Excelsior Academy,Academy sponsor led,All-through,Has a sixth form,1710,1439,Denton Road,Newcastle-upon-Tyne,NE15 6AF,01912288400,https://excelsior.laidlawschoolstrust.co.uk
+135449,333,Sandwell,6908,Q3 Academy Great Barr,Academy sponsor led,Secondary,Has a sixth form,1150,1163,Wilderness Lane,Birmingham,B43 7SD,01213586186,https://www.q3academy.org.uk
+135479,340,Knowsley,4615,All Saints Catholic High School,Voluntary aided school,Secondary,Has a sixth form,1150,1110,Roughwood Drive,Knowsley,L33 8XF,01514778740,http://allsaintschs.org.uk
+135507,302,Barnet,6906,Wren Academy Finchley,Academy sponsor led,All-through,Has a sixth form,1600,1639,Hilton Avenue,London,N12 9HB,02084926000,www.wrenacademyfinchley.org
+135508,357,Tameside,6905,Great Academy Ashton,Academy sponsor led,Secondary,Does not have a sixth form,1350,1299,Broadoak Road,Ashton-under-Lyne,OL6 8RF,01612419555,www.gaa.org.uk
+135531,207,Kensington and Chelsea,6905,Chelsea Academy,Academy sponsor led,Secondary,Has a sixth form,1050,1126,Lots Road,London,SW10 0AB,02073763019,http://chelsea-academy.org/
+135552,921,Isle of Wight,4604,Christ The King College,Voluntary aided school,Secondary,Has a sixth form,1700,1047,Wellington Road,Newport,PO30 5QT,01983537070,http://www.christthekingcollege.co.uk
+135563,925,Lincolnshire,6905,The Priory Witham Academy,Academy sponsor led,All-through,Has a sixth form,1009,1092,De Wint Avenue,Lincoln,LN6 7DT,01522882900,http://www.priorywitham.co.uk/
+135564,925,Lincolnshire,6906,The Priory City of Lincoln Academy,Academy sponsor led,Secondary,Has a sixth form,950,944,Skellingthorpe Road,Lincoln,LN6 0EP,01522882800,www.priorylincolnacademy.co.uk
+135565,925,Lincolnshire,6907,The Priory Academy LSST,Academy sponsor led,Secondary,Has a sixth form,1700,1770,Cross O'Cliff Hill,Lincoln,LN5 8PW,01522889977,www.prioryacademies.co.uk
+135575,801,"Bristol, City of",6908,Bristol Cathedral Choir School,Academy sponsor led,Secondary,Has a sixth form,1050,1183,College Square,Bristol,BS1 5TS,01173535000,http://bccs.bristol.sch.uk/
+135580,889,Blackburn with Darwen,6905,Darwen Aldridge Community Academy,Academy sponsor led,Secondary,Has a sixth form,1600,1065,Sudell Road,Darwen,BB3 3HD,01254819500,http://www.daca.uk.com/
+135582,894,Telford and Wrekin,6906,Haberdashers' Abraham Darby,Academy sponsor led,Secondary,Has a sixth form,1100,1058,Ironbridge Road,Telford,TF7 5HX,01952386000,http://www.haberdashersabrahamdarby.co.uk/
+135583,891,Nottinghamshire,6905,Samworth Church Academy,Academy sponsor led,Secondary,Has a sixth form,900,1004,Sherwood Hall Road,Mansfield,NG18 2DY,01623663450,http://www.samworthchurchacademy.co.uk/
+135584,210,Southwark,6912,Ark Globe Academy,Academy sponsor led,All-through,Has a sixth form,1645,1275,Harper Road,London,SE1 6AG,02074076877,https://arkglobe.org/
+135587,206,Islington,6906,City of London Academy Islington,Academy sponsor led,Secondary,Has a sixth form,805,896,Prebend Street,London,N1 8PQ,02072268611,www.colai.org.uk
+135598,810,"Kingston upon Hull, City of",6905,Liberty Academy,Academy sponsor led,Secondary,Does not have a sixth form,1550,1252,1 Bilton Grove,Hull,HU9 5YB,01482781912,https://lib.hlt.academy/
+135599,333,Sandwell,6909,Gospel Oak School,Academy sponsor led,Secondary,Has a sixth form,1400,1210,Bilston Road,Tipton,DY4 0BZ,01215561351,https://gospeloakschool.co.uk/
+135600,304,Brent,6906,Ark Academy,Academy sponsor led,All-through,Has a sixth form,1650,1642,Forty Avenue,Wembley,HA9 9JR,02083854370,www.arkacademy.org
+135619,929,Northumberland,6905,Bede Academy,Academy sponsor led,All-through,Has a sixth form,1780,2012,Sixth Avenue,Blyth,NE24 2SY,01670545111,www.bedeacademy.org.uk
+135620,942,Cumberland,6905,Richard Rose Morton Academy,Academy sponsor led,Secondary,Has a sixth form,900,883,Wigton Road,Carlisle,CA2 6LB,01228822644,http://www.rrma.org.uk/
+135621,942,Cumberland,6906,Richard Rose Central Academy,Academy sponsor led,Secondary,Has a sixth form,1450,1034,Victoria Place,Carlisle,CA1 1LY,01228822060,http://www.rrca.org.uk
+135628,852,Southampton,6905,Oasis Academy Lord's Hill,Academy sponsor led,Secondary,Not applicable,900,762,Romsey Road,Southampton,SO16 8FA,02380393660,http://www.oasisacademylordshill.org/
+135629,852,Southampton,6906,Oasis Academy Mayfield,Academy sponsor led,Secondary,Not applicable,900,884,Ashley Crescent,Southampton,SO19 9NA,02380328128,http://www.oasisacademymayfield.org/
+135630,886,Kent,6914,Leigh Academy Longfield,Academy sponsor led,Secondary,Has a sixth form,1150,980,Main Road,Longfield,DA3 7PH,01474700700,http://www.longfieldacademy.org
+135631,871,Slough,6905,The Langley Academy,Academy sponsor led,Secondary,Has a sixth form,900,1155,Langley Road,Slough,SL3 7EF,01753214440,www.langleyacademy.org
+135632,942,Cumberland,6907,West Lakes Academy,Academy sponsor led,Secondary,Has a sixth form,1150,1124,Main Street,Egremont,CA22 2DQ,01946820356,https://wla.education
+135649,888,Lancashire,6905,Accrington Academy,Academy sponsor led,Secondary,Has a sixth form,1150,993,Queens Road West,Accrington,BB5 4FF,01254304300,http://www.accrington-academy.org/
+135650,926,Norfolk,6905,The Open Academy,Academy sponsor led,Secondary,Has a sixth form,750,560,Salhouse Road,Norwich,NR7 9DL,01603481640,http://www.open-academy.org.uk/
+135651,881,Essex,6905,Lift New Rickstones,Academy sponsor led,Secondary,Has a sixth form,1100,1204,Conrad Road,Witham,CM8 2SD,01376515756,www.newrickstonesacademy.org
+135652,881,Essex,6906,Lift Greensward,Academy sponsor led,Secondary,Has a sixth form,1650,1613,Greensward Lane,Hockley,SS5 5HG,01702202571,https://sites.google.com/aetinet.org/greenswardwebsite/home
+135653,881,Essex,6907,Lift Maltings,Academy sponsor led,Secondary,Does not have a sixth form,1100,841,Spinks Lane,Witham,CM8 1EP,01376512911,http://www.maltingsacademy.org/
+135654,306,Croydon,6907,Oasis Academy Coulsdon,Academy sponsor led,Secondary,Does not have a sixth form,930,934,Homefield Road,Croydon,CR5 1ES,01737551161,http://www.oasisacademycoulsdon.org
+135661,355,Salford,6906,Oasis Academy MediaCityUK,Academy sponsor led,Secondary,Does not have a sixth form,1150,1013,King William Street,Manchester,M50 3UQ,01618866500,http://www.oasisacademymediacityuk.org/
+135662,884,"Herefordshire, County of",6905,The Hereford Church of England Academy,Academy sponsor led,Secondary,Does not have a sixth form,750,618,Marlbrook Road,Hereford,HR2 7NG,01432373570,http://www.theherefordacademy.org.uk/
+135663,801,"Bristol, City of",6911,Oasis Academy John Williams,Academy sponsor led,Secondary,Does not have a sixth form,900,860,Petherton Road,Bristol,BS14 9BU,01275894680,http://www.oasisacademyjohnwilliams.org/
+135665,826,Milton Keynes,6905,The Milton Keynes Academy,Academy sponsor led,Secondary,Has a sixth form,1550,1010,Fulwoods Drive,Milton Keynes,MK6 5LA,01908341700,http://www.miltonkeynesacademy.org.uk/
+135671,801,"Bristol, City of",6912,Oasis Academy Brightstowe,Academy sponsor led,Secondary,Has a sixth form,945,739,Penpole Lane,Bristol,BS11 0EB,01173167330,http://www.oasisacademybrightstowe.org/
+135672,884,"Herefordshire, County of",6906,The Steiner Academy Hereford,Academy sponsor led,All-through,Not applicable,332,348,Much Dewchurch,Hereford,HR2 8DL,01981540221,http://www.steineracademyhereford.org.uk
+135674,813,North Lincolnshire,6905,The St Lawrence Academy,Academy sponsor led,Secondary,Not applicable,825,806,Doncaster Road,Scunthorpe,DN15 7DF,01724842447,http://tsla.realsmartcloud.com/
+135676,213,Westminster,6908,Pimlico Academy,Academy sponsor led,Secondary,Has a sixth form,1250,1095,Lupus Street,London,SW1V 3AT,02078280881,http://www.pimlico.futureacademies.org
+135677,303,Bexley,6906,Harris Academy Falconwood,Academy sponsor led,Secondary,Has a sixth form,1150,1284,The Green,Welling,DA16 2PE,02083044916,http://www.harrisfalconwood.org.uk/
+135744,938,West Sussex,6911,The Sir Robert Woodard Academy,Academy sponsor led,Secondary,Has a sixth form,1400,1412,Upper Boundstone Lane,Sompting,BN15 9QZ,01903767434,www.srwa.woodard.co.uk
+135745,938,West Sussex,6912,The Littlehampton Academy,Academy sponsor led,Secondary,Has a sixth form,1900,1369,Fitzalan Road,Littlehampton,BN17 6FE,01903711120,http://www.tla.woodard.co.uk/
+135747,302,Barnet,5427,JCoSS,Voluntary aided school,Secondary,Has a sixth form,1360,1381,Castlewood Road,New Barnet,EN4 9GE,02083442220,www.jcoss.org
+135760,938,West Sussex,6913,Midhurst Rother College,Academy sponsor led,Secondary,Has a sixth form,1200,1158,North Street,Midhurst,GU29 9DT,01730812451,http://www.mrc-academy.org/
+135761,892,Nottingham,6906,Nottingham University Samworth Academy,Academy sponsor led,Secondary,Has a sixth form,950,921,Bramhall Road,Nottingham,NG8 4HY,01159291492,http://www.nusa.org.uk/
+135762,212,Wandsworth,4008,Saint John Bosco College,Voluntary aided school,Secondary,Has a sixth form,1050,828,Parkham Street,London,SW11 3DQ,02079248310,http://www.sjbc.wandsworth.sch.uk/
+135769,335,Walsall,6906,Ormiston Shelfield Community Academy,Academy sponsor led,Secondary,Has a sixth form,1375,1437,Broad Way,Walsall,WS4 1BW,01922685777,www.scacademy.co.uk
+135770,350,Bolton,6905,Essa Academy,Academy sponsor led,Secondary,Not applicable,990,1077,Lever Edge Lane,Bolton,BL3 3HH,01204333222,https://esa.northerneducationtrust.org/
+135804,865,Wiltshire,6905,The Wellington Academy,Academy sponsor led,Secondary,Has a sixth form,1300,1155,Tidworth Road,Ludgershall,SP11 9RR,01264405060,http://www.thewellingtonacademy.org.uk/
+135816,210,Southwark,6913,Harris Boys' Academy East Dulwich,Academy sponsor led,Secondary,Has a sixth form,950,907,Peckham Rye,London,SE22 0AT,02082995300,http://www.harrisdulwichboys.org.uk/
+135818,394,Sunderland,6906,Castle View Enterprise Academy,Academy sponsor led,Secondary,Not applicable,1050,1019,Cartwright Road,Sunderland,SR5 3DX,01915946330,http://www.castleviewenterpriseacademy.co.uk/
+135835,204,Hackney,6908,"The City Academy, Hackney",Academy sponsor led,Secondary,Has a sixth form,1170,1152,Homerton Row,London,E9 6EA,02085255440,https://www.thecityacademyhackney.org
+135864,357,Tameside,6906,Droylsden Academy,Academy sponsor led,Secondary,Not applicable,930,936,Manor Road,Manchester,M43 6QD,01613017600,http://www.droylsdenacademy.com/
+135866,380,Bradford,6908,Dixons Allerton Academy,Academy sponsor led,All-through,Has a sixth form,1885,1868,Rhodesway,Bradford,BD8 0DH,01274089890,http://www.dixonsaa.com
+135874,352,Manchester,6908,Manchester Enterprise Academy,Academy sponsor led,Secondary,Does not have a sixth form,1270,1186,Simonsway,Wythenshawe,M22 9RH,01614992726,http://www.manchesterenterpriseacademy.org.uk/
+135876,919,Hertfordshire,6905,Future Academies Watford,Academy sponsor led,Secondary,Has a sixth form,1350,1018,Horseshoe Lane,Watford,WD25 7HW,01923672964,www.watford.futureacademies.org
+135877,344,Wirral,6905,Birkenhead High School Academy,Academy sponsor led,All-through,Has a sixth form,1293,1212,86 Devonshire Place,Prenton,CH43 1TY,01516525777,http://www.birkenheadhigh.gdst.net/Pages/default.aspx
+135878,394,Sunderland,6907,Red House Academy,Academy sponsor led,Secondary,Not applicable,600,445,Rutherglen Road,Sunderland,SR5 5LN,01915111930,https://rha.northerneducationtrust.org/
+135879,825,Buckinghamshire,6905,The Aylesbury Vale Academy,Academy sponsor led,All-through,Has a sixth form,1440,1831,Paradise Orchard,Aylesbury,HP18 0WS,01296428551,http://www.theacademy.me
+135881,892,Nottingham,6907,Nottingham Academy,Academy sponsor led,All-through,Has a sixth form,2570,2121,Greenwood Road,Nottingham,NG3 7EB,01157483380,http://www.nottinghamacademy.org/
+135886,929,Northumberland,6906,NCEA Duke's Secondary School,Academy sponsor led,Secondary,Has a sixth form,1150,1045,Academy Road,Ashington,NE63 9FZ,01670816111,http://www.ncea.org.uk/
+135888,886,Kent,6916,Skinners' Kent Academy,Academy sponsor led,Secondary,Has a sixth form,1150,1035,Sandown Park,Tunbridge Wells,TN2 4PY,01892534377,https://www.skinnerskentacademy.org.uk/
+135895,881,Essex,6908,The Basildon Lower Academy,Academy sponsor led,Secondary,Not applicable,1350,909,Timberlog Close,Basildon,SS14 1UX,01268552536,http://www.basildonacademies.org.uk/
+135897,881,Essex,6909,The Basildon Upper Academy,Academy sponsor led,Secondary,Has a sixth form,1400,913,Wickford Avenue,Basildon,SS13 3HL,01268552536,http://www.basildonacademies.org.uk/
+135904,926,Norfolk,6906,City Academy Norwich,Academy sponsor led,Secondary,Has a sixth form,1100,682,299 Bluebell Road,Norwich,NR4 7LP,,https://canorwich.org
+135907,330,Birmingham,6905,E-ACT Heartlands Academy,Academy sponsor led,Secondary,Has a sixth form,950,826,Great Francis Street,Birmingham,B7 4QR,01214643931,https://heartlandsacademy.e-act.org.uk
+135911,330,Birmingham,6907,E-ACT Shenley Academy,Academy sponsor led,Secondary,Has a sixth form,965,790,Shenley Lane,Birmingham,B29 4HE,01214645191,https://shenleyacademy.e-act.org.uk/
+135913,885,Worcestershire,6905,Tudor Grange Academy Worcester,Academy sponsor led,Secondary,Has a sixth form,1250,1090,Bilford Road,Worcester,WR3 8HN,01905454627,http://www.worcs.tgacademy.org.uk/
+135934,373,Sheffield,6907,E-Act Parkwood Academy,Academy sponsor led,Secondary,Does not have a sixth form,930,856,Longley Avenue West,Sheffield,S5 8UL,01142310221,https://parkwoodacademy.e-act.org.uk/
+135935,383,Leeds,6906,Leeds West Academy,Academy sponsor led,Secondary,Does not have a sixth form,1500,1450,Intake Lane,Leeds,LS13 1DQ,01132295454,www.leedswestacademy.org.uk
+135936,888,Lancashire,6906,Fulwood Academy,Academy sponsor led,Secondary,Does not have a sixth form,1000,936,Black Bull Lane,Preston,PR2 9YR,01772719060,http://www.fulwoodacademy.co.uk/
+135940,943,Westmorland and Furness,6908,Furness Academy,Academy sponsor led,Secondary,Not applicable,1200,1188,Park Drive,Barrow-in-Furness,LA13 9BB,01229484270,http://www.furnessacademy.co.uk/
+135942,371,Doncaster,6906,De Warenne Academy,Academy sponsor led,Secondary,Does not have a sixth form,750,757,Gardens Lane,Doncaster,DN12 3JY,01709864001,http://www.dewarenne.org.uk/
+135945,810,"Kingston upon Hull, City of",6906,Sirius Academy West,Academy sponsor led,Secondary,Has a sixth form,1650,1460,296 Anlaby Park Road South,Hull,HU4 7JB,01482352939,http://www.sirius-academy.org.uk/
+135946,823,Central Bedfordshire,6905,All Saints Academy Dunstable,Academy sponsor led,Secondary,Has a sixth form,740,564,Houghton Road,Dunstable,LU5 5AB,01582619700,http://www.allsaintsacademydunstable.org/
+135951,303,Bexley,6907,Haberdashers' Crayford Academy,Academy sponsor led,Secondary,Has a sixth form,1150,1078,Iron Mill Lane,Dartford,DA1 4RS,01322402180,https://www.habscrayford.org.uk/
+135955,306,Croydon,6908,Harris Academy Purley,Academy sponsor led,Secondary,Has a sixth form,1150,1022,Kendra Hall Road,South Croydon,CR2 6DT,02086811141,http://www.harrispurley.org.uk
+135956,335,Walsall,6907,Grace Academy Darlaston,Academy sponsor led,Secondary,Has a sixth form,1075,1068,Herberts Park Road,Wednesbury,WS10 8QJ,01215683300,https://darlaston.graceacademy.org.uk/
+135957,881,Essex,6910,Lift Clacton,Academy sponsor led,Secondary,Has a sixth form,1550,1516,Pathfields Road,Clacton on Sea,CO15 3JL,01255428131,https://www.liftclacton.org/
+135958,308,Enfield,6906,Oasis Academy Hadley,Academy sponsor led,All-through,Has a sixth form,1650,1511,143 South Street,Enfield,EN3 4PX,02088046946,www.oasisacademyhadley.org
+135959,801,"Bristol, City of",6913,Bristol Metropolitan Academy,Academy sponsor led,Secondary,Has a sixth form,945,1096,Snowdon Road,Bristol,BS16 2HD,01173772071,www.bristolmet.net
+135960,883,Thurrock,6906,Ormiston Park Academy,Academy sponsor led,Secondary,Does not have a sixth form,750,669,Belhus Park Lane,South Ockendon,RM15 4RU,01708865180,https://ormistonpark.org.uk/
+135961,384,Wakefield,6905,Outwood Grange Academy,Academy sponsor led,Secondary,Has a sixth form,2200,1932,Potovens Lane,Wakefield,WF1 2PF,01924204350,http://www.grange.outwood.com/
+135962,938,West Sussex,6914,Shoreham Academy,Academy sponsor led,Secondary,Has a sixth form,1700,1777,Kingston Lane,Shoreham-by-Sea,BN43 6YT,01273274100,http://www.shoreham-academy.org
+135963,371,Doncaster,6907,Outwood Academy Adwick,Academy sponsor led,Secondary,Has a sixth form,1300,1117,Windmill Balk Lane,Doncaster,DN6 7SF,01302722237,http://www.adwick.outwood.com/
+135964,887,Medway,6905,Leigh Academy Strood,Academy sponsor led,Secondary,Has a sixth form,1500,1305,Carnation Road,Rochester,ME2 2SX,01634717121,http://www.stroodacademy.org.uk
+135965,851,Portsmouth,6905,Ark Charter Academy,Academy sponsor led,Secondary,Does not have a sixth form,900,917,Hyde Park Road,Southsea,PO5 4HL,02392824204,http://charteracademy.org.uk/
+135966,940,North Northamptonshire,6908,Kettering Buccleuch Academy,Academy sponsor led,All-through,Has a sixth form,1520,1851,Weekley Glebe Road,Kettering,NN16 9NS,01536515644,www.kba.uk
+135967,940,North Northamptonshire,6909,Kettering Science Academy,Academy sponsor led,Secondary,Has a sixth form,,1454,Deeble Road,Kettering,NN15 7AA,01536532700,www.ketteringscienceacademy.org
+135968,306,Croydon,6909,Oasis Academy Shirley Park,Academy sponsor led,Secondary,Has a sixth form,1955,1659,Shirley Road,Croydon,CR9 7AL,02086560222,www.oasisacademyshirleypark.org
+135970,330,Birmingham,6908,Ark St Alban's Academy,Academy sponsor led,Secondary,Has a sixth form,800,826,Conybere Street,Birmingham,B12 0YH,01214461300,http://arkstalbans.org/
+135971,334,Solihull,6906,Park Hall Academy,Academy sponsor led,Secondary,Has a sixth form,1450,1270,Water Orton Road,Birmingham,B36 9HF,01217480400,http://www.parkhallschool.org.uk/
+135973,304,Brent,6907,E-ACT Crest Academy,Academy sponsor led,Secondary,Has a sixth form,1650,1206,Crest Road,London,NW2 7SN,02084524842,https://crestacademy.e-act.org.uk/
+135979,333,Sandwell,6910,Ormiston Sandwell Community Academy,Academy sponsor led,Secondary,Does not have a sixth form,1100,1159,Lower City Road,Oldbury,B69 2HE,01215525501,http://www.ormistonsandwell.org.uk/
+135980,874,Peterborough,6906,Ormiston Bushfield Academy,Academy sponsor led,Secondary,Has a sixth form,1250,1230,Ortongate,Peterborough,PE2 5RQ,01733233014,http://www.bushfield.co.uk/
+136013,921,Isle of Wight,2044,The Bay Church of England School,Voluntary controlled school,All-through,Does not have a sixth form,1470,1249,Winchester Park Road,Sandown,PO36 9BA,01983403284,www.bayceschool.org
+136016,916,Gloucestershire,6905,"All Saints' Academy, Cheltenham",Academy sponsor led,Secondary,Has a sixth form,1150,1102,Blaisdon Way,Cheltenham,GL51 0WH,01242711200,http://www.asachelt.org/
+136027,353,Oldham,6905,Oasis Academy Oldham,Academy sponsor led,Secondary,Not applicable,1500,1411,Hollins Road,Oldham,OL8 4JZ,01616249630,http://www.oasisacademyoldham.org/
+136028,301,Barking and Dagenham,4704,Dagenham Park CofE School,Voluntary controlled school,Secondary,Has a sixth form,1470,1458,School Road,Dagenham,RM10 9QH,02082704400,http://www.dagenhampark.org.uk/
+136032,330,Birmingham,6909,E-ACT North Birmingham Academy,Academy sponsor led,Secondary,Has a sixth form,1150,1112,395 College Road,Birmingham,B44 0HF,01213731647,https://northbirminghamacademy.e-act.org.uk/
+136042,372,Rotherham,6905,Maltby Academy,Academy sponsor led,Secondary,Has a sixth form,1200,1121,Braithwell Road,Rotherham,S66 8AB,01709812864,www.maltbyacademy.com
+136044,925,Lincolnshire,6909,St George's Academy,Academy sponsor led,Secondary,Has a sixth form,2425,2329,Westgate,Sleaford,NG34 7PP,01529302487,http://www.st-georges-academy.org/
+136085,822,Bedford,6905,Bedford Academy,Academy sponsor led,Secondary,Has a sixth form,1500,1375,Mile Road,Bedford,MK42 9TR,01234301500,http://bedfordacademy.co.uk/
+136090,311,Havering,6905,Drapers' Academy,Academy sponsor led,Secondary,Has a sixth form,1120,1206,Settle Road,Romford,RM3 9XR,01708371331,http://www.drapersacademy.com
+136091,333,Sandwell,4028,The Phoenix Collegiate,Foundation school,Secondary,Has a sixth form,2008,1920,Clarkes Lane,West Bromwich,B71 2BX,01215888384,www.aspirebelievesucceed.com
+136094,381,Calderdale,6905,Trinity Academy Halifax,Academy sponsor led,Secondary,Does not have a sixth form,1650,1599,Shay Lane,Halifax,HX2 9TZ,01422244890,https://halifax.trinitymat.org
+136102,861,Stoke-on-Trent,6905,Co-op Academy Stoke-On-Trent,Academy sponsor led,Secondary,Not applicable,1230,1248,Westport Road,Stoke-on-Trent,ST6 4LD,01782882300,stokeontrent.coopacademies.co.uk
+136105,352,Manchester,6913,Manchester Communication Academy,Academy sponsor led,Secondary,Does not have a sixth form,1200,1299,Silchester Drive,Manchester,M40 8NT,01612020161,http://www.manchestercommunicationacademy.com/
+136106,845,East Sussex,6905,The Eastbourne Academy,Academy sponsor led,Secondary,Not applicable,900,800,Brodrick Road,Eastbourne,BN22 9RQ,01323514900,http://www.theeastbourneacademy.org
+136107,887,Medway,6906,Brompton Academy,Academy sponsor led,Secondary,Has a sixth form,1400,1382,Marlborough Road,Gillingham,ME7 5HT,01634852341,http://www.bromptonacademy.org.uk
+136108,887,Medway,6907,The Victory Academy,Academy sponsor led,Secondary,Has a sixth form,1500,1221,Magpie Hall Road,Chatham,ME4 5JB,03333602140,http://www.thevictoryacademy.org.uk/
+136115,353,Oldham,6906,E-ACT the Oldham Academy North,Academy sponsor led,Secondary,Does not have a sixth form,1380,1284,Broadway,Oldham,OL2 5BF,01616522428,http://theoldhamacademynorth.e-act.org.uk
+136119,341,Liverpool,6908,The Academy of St Nicholas,Academy sponsor led,Secondary,Has a sixth form,1080,924,51 Horrocks Avenue,Liverpool,L19 5NY,01512302570,http://www.theacademyofstnicholas.org.uk
+136120,839,"Bournemouth, Christchurch and Poole",6905,The Bishop of Winchester Academy,Academy sponsor led,Secondary,Has a sixth form,1250,1178,Mallard Road,Bournemouth,BH8 9PW,01202512697,http://www.tbowa.org/
+136125,839,"Bournemouth, Christchurch and Poole",6906,The Bourne Academy,Academy sponsor led,Secondary,Has a sixth form,1050,946,Hadow Road,Bournemouth,BH10 5HS,01202528554,www.thebourneacademy.com
+136126,331,Coventry,6906,Sidney Stringer Academy,Academy sponsor led,Secondary,Has a sixth form,1350,1495,2 Primrose Hill Street,Coventry,CV1 5LY,02476251756,http://www.sidneystringeracademy.org.uk/
+136127,830,Derbyshire,6905,Shirebrook Academy,Academy sponsor led,Secondary,Not applicable,850,812,Common Lane,Mansfield,NG20 8QF,01623742722,http://www.shirebrookacademy.org/
+136128,886,Kent,6905,Knole Academy,Academy sponsor led,Secondary,Has a sixth form,1550,1410,Knole Academy,Sevenoaks,TN13 3LE,01732454608,www.knoleacademy.org
+136135,350,Bolton,6907,Kearsley Academy,Academy sponsor led,Secondary,Does not have a sixth form,950,780,Springfield Road,Bolton,BL4 8HY,01204332555,http://www.ka.northerneducationtrust.org/
+136136,860,Staffordshire,6905,"Landau Forte Academy, Amington",Academy sponsor led,Secondary,Does not have a sixth form,960,931,Woodland Road,Tamworth,B77 4FF,01827301800,www.lfata.org.uk
+136137,204,Hackney,6909,Skinners' Academy,Academy sponsor led,Secondary,Has a sixth form,1150,987,Woodberry Grove,London,N4 1SY,02088007411,http://www.skinnersacademy.org.uk
+136141,342,St. Helens,6905,The Sutton Academy,Academy sponsor led,Secondary,Has a sixth form,1550,1451,Elton Head Road,St Helens,WA9 5AU,01744678859,https://www.thesuttonacademy.org.uk/
+136142,879,Plymouth,6905,All Saints Church of England Academy,Academy sponsor led,Secondary,Does not have a sixth form,1150,648,Pennycross,Plymouth,PL5 3NE,01752705131,http://www.asap.org.uk/
+136145,861,Stoke-on-Trent,6906,Ormiston Sir Stanley Matthews Academy,Academy sponsor led,Secondary,Does not have a sixth form,1080,1190,Beaconsfield Drive,Stoke-on-Trent,ST3 3JD,01782882200,http://www.ormistonsirstanleymatthewsacademy.co.uk/
+136146,808,Stockton-on-Tees,6906,North Shore Academy,Academy sponsor led,Secondary,Not applicable,1050,816,Talbot Street,Stockton-on-Tees,TS20 2AY,01642612381,https://nsa.northerneducationtrust.org/
+136147,308,Enfield,6907,Lift Aylward,Academy sponsor led,Secondary,Has a sixth form,1485,1401,Windmill Road,London,N18 1NB,02088031738,http://www.liftaylward.org
+136152,330,Birmingham,6906,King Edward VI Sheldon Heath Academy,Academy sponsor led,Secondary,Has a sixth form,1350,1192,Sheldon Heath Road,Birmingham,B26 2RZ,01216472471,http://www.keshacademy.com/
+136156,850,Hampshire,6905,Havant Academy,Academy sponsor led,Secondary,Not applicable,700,534,Wakefords Way,Havant,PO9 5JD,02393063592,http://www.havant-tkat.org/
+136164,846,Brighton and Hove,6905,Brighton Aldridge Community Academy,Academy sponsor led,Secondary,Has a sixth form,1150,813,Lewes Road,Brighton,BN1 9PW,01273691191,https://www.baca-uk.org.uk
+136172,205,Hammersmith and Fulham,6906,Hammersmith Academy,Academy sponsor led,Secondary,Has a sixth form,975,950,25 Cathnor Road,London,W12 9JD,02082226000,http://hammersmithacademy.org
+136174,352,Manchester,6914,Co-op Academy Manchester,Academy sponsor led,Secondary,Not applicable,1650,1610,Plant Hill Road,Manchester,M9 0WQ,01617953005,manchester.coopacademies.co.uk
+136177,886,Kent,6918,Duke of York's Royal Military School,Academy sponsor led,Secondary,Has a sixth form,722,452,Duke of York's Royal Military School,Dover,CT15 5EQ,01304245023,www.doyrms.com
+136183,865,Wiltshire,6906,Sarum Academy,Academy sponsor led,Secondary,Has a sixth form,1150,781,Westwood Road,Salisbury,SP2 9HS,01722323431,http://www.sarumacademy.org/
+136184,896,Cheshire West and Chester,6906,The Winsford Academy,Academy sponsor led,Secondary,Does not have a sixth form,1312,1023,Grange Lane,Winsford,CW7 2BT,01606592300,http://winsford.academy/
+136185,876,Halton,6905,Ormiston Bolingbroke Academy,Academy sponsor led,Secondary,Has a sixth form,1250,829,Barnfield Avenue,Runcorn,WA7 6EP,01928711643,http://www.ormistonbolingbrokeacademy.co.uk/
+136186,926,Norfolk,6907,Ormiston Victory Academy,Academy sponsor led,Secondary,Has a sixth form,1250,1477,Middleton Crescent,Norwich,NR5 0PX,01603742310,http://www.ormistonvictoryacademy.co.uk/
+136187,926,Norfolk,6908,Ormiston Venture Academy,Academy sponsor led,Secondary,Not applicable,900,902,Oriel Avenue,Gorleston,NR31 7JJ,01493662966,www.ormistonventureacademy.co.uk
+136192,812,North East Lincolnshire,6908,Cleethorpes Academy,Academy sponsor led,Secondary,Not applicable,900,843,Grainsby Avenue,Cleethorpes,DN35 9NX,01472582310,http://www.cleethorpesacademy.co.uk/
+136193,933,Somerset,6905,Pyrland School,Academy sponsor led,Secondary,Not applicable,1050,996,Cheddon Road,Taunton,TA2 7QP,01823348200,http://www.pyrlandschool.com/
+136194,925,Lincolnshire,6910,The Priory Ruskin Academy,Academy sponsor led,Secondary,Has a sixth form,1250,1379,Rushcliffe Road,Grantham,NG31 8ED,01476410410,http://www.prioryruskin.co.uk/
+136195,881,Essex,6911,Colchester Academy,Academy sponsor led,Secondary,Not applicable,910,899,Hawthorn Avenue,Colchester,CO4 3JL,01206861217,http://www.colchesteracademy.org.uk/
+136197,886,Kent,6919,The John Wallis Church of England Academy,Academy sponsor led,All-through,Has a sixth form,1790,1731,Millbank Road,Ashford,TN23 3HG,01233623465,http://www.thejohnwallisacademy.org
+136198,380,Bradford,6909,Carlton Keighley,Academy sponsor led,Secondary,Does not have a sixth form,900,790,Green Head Road,Keighley,BD20 6EB,01535210333,https://carltonkeighley.org.uk/
+136200,878,Devon,6905,Dartmouth Academy,Academy sponsor led,All-through,Has a sixth form,810,452,Milton Lane,Dartmouth,TQ6 9HW,01803839700,www.dartmouthacademy.org.uk
+136201,941,West Northamptonshire,6910,Malcolm Arnold Academy,Academy sponsor led,Secondary,Has a sixth form,1450,1307,Trinity Avenue,Northampton,NN2 6JW,01604778000,http://www.malcolmarnoldacademy.co.uk/
+136202,926,Norfolk,6909,King's Lynn Academy,Academy sponsor led,Secondary,Not applicable,1100,952,Queen Mary Road,King's Lynn,PE30 4QG,01553774671,http://www.kingslynnacademy.co.uk/
+136203,306,Croydon,6910,The Quest Academy,Academy sponsor led,Secondary,Has a sixth form,1115,903,Farnborough Avenue,South Croydon,CR2 8HD,02086578935,http://thequestacademy.org.uk/
+136204,926,Norfolk,6910,The Thetford Academy,Academy sponsor led,Secondary,Has a sixth form,2050,1361,Croxton Road,Thetford,IP24 1LH,01842754875,https://www.thethetfordacademy.org
+136205,886,Kent,6920,Leigh Academy Wilmington,Academy sponsor led,Secondary,Has a sixth form,1400,1381,Common Lane,Wilmington,DA2 7DR,01322272111,www.wilmingtonacademy.org.uk
+136206,839,"Bournemouth, Christchurch and Poole",6907,St Aldhelm's Academy,Academy sponsor led,Secondary,Does not have a sixth form,900,841,Herbert Avenue,Poole,BH12 4HS,01202732500,www.staldhelms-academy.co.uk
+136208,318,Richmond upon Thames,6907,Lift Richmond Park,Academy sponsor led,Secondary,Has a sixth form,1100,1039,Park Avenue,London,SW14 8RG,02088768891,http://www.richmondparkacademy.org
+136213,330,Birmingham,6910,Harborne Academy,Academy sponsor led,Secondary,Does not have a sixth form,600,606,Harborne Road,Birmingham,B15 3JL,01214642737,http://www.harborneacademy.co.uk/
+136217,925,Lincolnshire,6911,Skegness Academy,Academy sponsor led,Secondary,Has a sixth form,1340,932,Burgh Road,Skegness,PE25 2QH,01754879122,http://www.skegnessacademy.org/
+136261,931,Oxfordshire,6907,Oxford Spires Academy,Academy sponsor led,Secondary,Has a sixth form,1050,1306,Glanville Road,Oxford,OX4 2AU,01865428200,http://www.oxfordspiresacademy.org/
+136266,874,Peterborough,5417,Arthur Mellows Village College,Academy converter,Secondary,Has a sixth form,1720,1651,Helpston Road,Peterborough,PE6 7JX,01733252235,www.arthurmellows.org
+136267,317,Redbridge,5400,Chadwell Heath Academy,Academy converter,Secondary,Has a sixth form,1250,1250,Christie Gardens,Romford,RM6 4RS,02082525151,http://chadwellacademy.org.uk/
+136268,812,North East Lincolnshire,4078,Waltham Toll Bar Academy,Academy converter,Secondary,Has a sixth form,2355,1730,Station Road,Grimsby,DN36 4RZ,01472500505,http://www.walthamtollbaracademy.co.uk/
+136271,935,Suffolk,4036,Hartismere School,Academy converter,Secondary,Has a sixth form,1000,1051,Castleton Way,Eye,IP23 7BL,01379870315,http://www.hartismere.com/
+136272,882,Southend-on-Sea,5401,Westcliff High School for Boys Academy,Academy converter,Secondary,Has a sixth form,1300,1292,Kenilworth Gardens,Westcliff-on-Sea,SS0 0BP,01702475443,http://www.whsb.essex.sch.uk
+136273,357,Tameside,5400,Audenshaw School,Academy converter,Secondary,Does not have a sixth form,1140,1116,Hazel Street,Manchester,M34 5NB,01613362133,www.audenshawschool.org.uk
+136276,919,Hertfordshire,5401,Watford Grammar School for Boys,Academy converter,Secondary,Has a sixth form,1496,1610,Rickmansworth Road,Watford,WD18 7JF,01923208900,http://www.watfordboys.org
+136277,812,North East Lincolnshire,4084,Healing Academy,Academy converter,Secondary,Does not have a sixth form,1020,778,Low Road,Grimsby,DN41 7QD,01472502400,https://hsa.harbourlearningtrust.com/
+136278,895,Cheshire East,5401,The Fallibroome Academy,Academy converter,Secondary,Has a sixth form,1535,1551,Priory Lane,Macclesfield,SK10 4AF,01625827898,http://fallibroome.academy/
+136279,895,Cheshire East,4220,Brine Leas School,Academy converter,Secondary,Has a sixth form,1350,1411,Audlem Road,Nantwich,CW5 7DY,01270625663,http://brineleas.co.uk/
+136281,305,Bromley,5406,Kemnal Technology College,Academy converter,Secondary,Has a sixth form,700,509,Sevenoaks Way,Sidcup,DA14 5AA,02083007112,www.kemnal-tkat.org
+136283,382,Kirklees,5401,Heckmondwike Grammar School,Academy converter,Secondary,Has a sixth form,1400,1468,High Street,Heckmondwike,WF16 0AH,01924402202,http://www.heckgrammar.co.uk
+136286,886,Kent,5434,Westlands School,Academy converter,Secondary,Has a sixth form,1604,1746,Westlands Avenue,Sittingbourne,ME10 1PF,01795477475,http://www.westlands.org.uk/
+136287,878,Devon,5405,Uffculme School,Academy converter,Secondary,Does not have a sixth form,940,1085,Chapel Hill,Cullompton,EX15 3AG,01884840458,https://uffculmeschool.bep.ac/
+136289,919,Hertfordshire,5403,Watford Grammar School for Girls,Academy converter,Secondary,Has a sixth form,1310,1429,Lady's Close,Watford,WD18 0AE,01923223403,http://www.watfordgrammarschoolforgirls.org.uk/
+136290,302,Barnet,5401,"Queen Elizabeth's School, Barnet",Academy converter,Secondary,Has a sixth form,1200,1314,Queen's Road,Barnet,EN5 4DQ,02084414646,www.qebarnet.co.uk
+136291,891,Nottinghamshire,5401,George Spencer Academy,Academy converter,Secondary,Has a sixth form,1430,1633,Arthur Mee Road,Nottingham,NG9 7EW,01159170100,https://georgespencer.org.uk
+136292,916,Gloucestershire,5410,The Cotswold Academy,Academy converter,Secondary,Has a sixth form,1402,1500,The Avenue,Cheltenham,GL54 2BD,01451820554,http://www.cotswold.gloucs.sch.uk
+136295,933,Somerset,4274,Holyrood Academy,Academy converter,Secondary,Has a sixth form,1300,1321,Zembard Lane,Chard,TA20 1JL,01460260100,http://www.holyroodacademy.com
+136296,865,Wiltshire,5414,Hardenhuish School,Academy converter,Secondary,Has a sixth form,1678,1559,Hardenhuish Lane,Chippenham,SN14 6RJ,01249650693,http://www.hardenhuish.wilts.sch.uk
+136297,358,Trafford,5405,Urmston Grammar Academy,Academy converter,Secondary,Has a sixth form,1097,1124,Newton Road,Manchester,M41 5UG,01617482875,http://www.urmstongrammar.org.uk/
+136298,210,Southwark,4318,The Charter School North Dulwich,Academy converter,Secondary,Has a sixth form,1130,1330,Red Post Hill,London,SE24 9JH,02073466600,www.charternorthdulwich.org.uk
+136299,941,West Northamptonshire,5404,Northampton School for Boys,Academy converter,Secondary,Has a sixth form,1617,1713,Billing Road,Northampton,NN1 5RT,01604230240,http://www.nsb.northants.sch.uk/
+136301,372,Rotherham,4024,Brinsworth Academy,Academy converter,Secondary,Has a sixth form,1487,1384,Brinsworth Road,Rotherham,S60 5EJ,01709828383,http://www.brinsworthacademy.org.uk/
+136302,886,Kent,5421,The Canterbury Academy,Academy converter,Secondary,Has a sixth form,1300,1984,Knight Avenue,Canterbury,CT2 8QA,01227463971,http://www.canterbury.kent.sch.uk/
+136304,886,Kent,4031,Orchards Academy,Academy converter,Secondary,Does not have a sixth form,828,545,St Mary's Road,Swanley,BR8 7TE,01322665231,http://www.orchards-tkat.org
+136305,886,Kent,4080,Highsted Grammar School,Academy converter,Secondary,Has a sixth form,830,832,Highsted Road,Sittingbourne,ME10 4PT,01795424223,http://www.highsted.kent.sch.uk
+136306,916,Gloucestershire,4001,Sir Thomas Rich's School,Academy converter,Secondary,Has a sixth form,1150,1249,Oakleaze,Gloucester,GL2 0LF,01452338400,http://strschool.co.uk/
+136307,870,Reading,4020,Highdown School and Sixth Form Centre,Academy converter,Secondary,Has a sixth form,1440,1545,Surley Row,Reading,RG4 8LR,01189015800,http://www.highdown.reading.sch.uk
+136308,302,Barnet,5406,Ashmole Academy,Academy converter,Secondary,Has a sixth form,1551,1823,Cecil Road,London,N14 5RJ,02083612703,http://www.ashmoleacademy.org
+136309,210,Southwark,4265,Kingsdale Foundation School,Academy converter,Secondary,Has a sixth form,1750,2547,Alleyn Park,London,SE21 8SQ,02086707575,http://www.kingsdalefoundationschool.org.uk/
+136310,334,Solihull,4014,"Tudor Grange Academy, Solihull",Academy converter,Secondary,Has a sixth form,1690,1705,Dingle Lane,Solihull,B91 3PD,01217055100,http://www.solihull.tgacademy.org.uk
+136311,800,Bath and North East Somerset,4133,Somervale Secondary School,Academy converter,Secondary,Has a sixth form,839,794,Redfield Road,Radstock,BA3 2JD,01761414276,http://www.somervaleschool.com
+136313,887,Medway,5445,The Rochester Grammar School,Academy converter,Secondary,Has a sixth form,1110,1171,Maidstone Road,Rochester,ME1 3BY,03333602120,http://www.rochestergrammar.org.uk
+136315,925,Lincolnshire,5401,Queen Elizabeth's Grammar Alford - A Selective Academy,Academy converter,Secondary,Has a sixth form,628,533,Station Road,Alford,LN13 9HY,01507462403,http://www.qegs.co.uk
+136317,886,Kent,5463,Sandwich Technology School,Academy converter,Secondary,Has a sixth form,1368,1235,Deal Road,Sandwich,CT13 0FA,01304610000,http://www.sandwich-tech.kent.sch.uk
+136319,821,Luton,4104,Denbigh High School,Academy converter,Secondary,Does not have a sixth form,1120,1123,Alexandra Avenue,Luton,LU3 1HE,01582736611,http://www.denbighhigh.co.uk
+136321,880,Torbay,5401,Torquay Boys' Grammar School,Academy converter,Secondary,Has a sixth form,1160,1100,Shiphay Manor Drive,Torquay,TQ2 7EL,01803615501,http://www.tbgs.co.uk/
+136322,935,Suffolk,4102,Samuel Ward Academy,Academy converter,Secondary,Has a sixth form,1250,1152,Chalkstone Way,Haverhill,CB9 0LD,01440761511,http://www.samuelward.co.uk
+136323,860,Staffordshire,4061,John Taylor High School,Academy converter,Secondary,Has a sixth form,1800,1499,Dunstall Road,Burton-on-Trent,DE13 8AZ,01283247800,www.jths.co.uk
+136324,886,Kent,5414,Fulston Manor School,Academy converter,Secondary,Has a sixth form,1104,1325,Brenchley Road,Sittingbourne,ME10 4EG,01795475228,http://www.fulstonmanor.kent.sch.uk
+136327,308,Enfield,4015,Kingsmead School,Academy converter,Secondary,Has a sixth form,1470,1502,196 Southbury Road,Enfield,EN1 1YQ,02083515000,http://www.kingsmeadschool.org/
+136329,312,Hillingdon,4654,Guru Nanak Sikh Academy,Academy converter,All-through,Has a sixth form,1500,1580,Springfield Road,Hayes,UB4 0LT,02085736085,http://www.gurunanaksikhacademy.co.uk/
+136331,372,Rotherham,4025,Wales High School,Academy converter,Secondary,Has a sixth form,1867,1815,Storth Lane,Sheffield,S26 5QQ,01909771291,http://www.waleshigh.com/
+136333,334,Solihull,4017,Arden,Academy converter,Secondary,Has a sixth form,1490,1817,Station Road,Solihull,B93 0PT,01564773348,http://www.arden.solihull.sch.uk/
+136334,303,Bexley,5403,Beths Grammar School,Academy converter,Secondary,Has a sixth form,1740,1664,Hartford Road,Bexley,DA5 1NE,01322556538,http://www.beths.bexley.sch.uk
+136335,800,Bath and North East Somerset,4128,Norton Hill Academy,Academy converter,Secondary,Has a sixth form,1718,1765,Charlton Road,Radstock,BA3 4AD,01761412557,http://www.nortonhillschool.com
+136336,878,Devon,4184,Ivybridge Community College,Academy converter,Secondary,Has a sixth form,2500,2323,Harford Road,Ivybridge,PL21 0JA,01752691000,http://www.ivybridge.devon.sch.uk/
+136337,887,Medway,4069,Fort Pitt Grammar School,Academy converter,Secondary,Has a sixth form,1027,987,Fort Pitt Hill,Chatham,ME4 6TJ,01634842359,http://www.fortpitt.medway.sch.uk
+136340,895,Cheshire East,4123,Sandbach High School and Sixth Form College,Academy converter,Secondary,Has a sixth form,1426,1358,Middlewich Road,Sandbach,CW11 3NT,01270765031,http://www.sandbachhigh.co.uk
+136341,313,Hounslow,4027,Lampton Academy,Academy converter,Secondary,Has a sixth form,1502,1510,Lampton Avenue,Hounslow,TW3 4EP,02085721936,http://www.lampton.org.uk
+136342,881,Essex,5415,King Harold Business & Enterprise Academy,Academy converter,Secondary,Does not have a sixth form,750,797,Broomstick Hall Road,Waltham Abbey,EN9 1LF,01992714800,http://www.kha-tkat.org/
+136343,383,Leeds,4112,Garforth Academy,Academy converter,Secondary,Has a sixth form,2065,1880,Lidgett Lane,Leeds,LS25 1LJ,01132127127,www.garforthacademy.org.uk
+136347,334,Solihull,4661,John Henry Newman Catholic College,Academy sponsor led,Secondary,Has a sixth form,1200,1301,Chelmsley Road,Birmingham,B37 5GA,01217705331,http://johnhenrynewmancatholiccollege.org.uk/
+136349,886,Kent,5455,Leigh Academy Tonbridge,Academy converter,Secondary,Has a sixth form,1020,715,Brook Street,Tonbridge,TN9 2PH,01732500600,http://leighacademytonbridge.org.uk
+136350,925,Lincolnshire,5406,Caistor Grammar School,Academy converter,Secondary,Has a sixth form,649,669,Church Street,Market Rasen,LN7 6QJ,01472851250,http://www.caistorgrammar.com/
+136352,391,Newcastle upon Tyne,4429,Gosforth Academy,Academy converter,Secondary,Has a sixth form,1730,1927,Knightsbridge,Newcastle-upon-Tyne,NE3 2JH,01912851000,https://www.gosforthacademy.org.uk/
+136353,916,Gloucestershire,5403,Pate's Grammar School,Academy converter,Secondary,Has a sixth form,1220,1288,Princess Elizabeth Way,Cheltenham,GL51 0HG,01242523169,http://www.patesgs.org/
+136355,305,Bromley,5418,Darrick Wood School,Academy converter,Secondary,Has a sixth form,1825,1687,Lovibonds Avenue,Orpington,BR6 8ER,01689850271,www.darrickwood.bromley.sch.uk
+136357,943,Westmorland and Furness,5411,Queen Elizabeth School,Academy converter,Secondary,Has a sixth form,1228,1156,Kirkby Lonsdale,,LA6 2HJ,01524271275,www.qes.org.uk
+136358,925,Lincolnshire,5418,Branston Community Academy,Academy converter,Secondary,Has a sixth form,1225,1152,Station Road,Lincoln,LN4 1LH,01522880400,http://www.branstonca.lincs.sch.uk/
+136359,886,Kent,5406,Dartford Grammar School,Academy converter,Secondary,Has a sixth form,1550,1543,West Hill,Dartford,DA1 2HW,01322223039,http://www.dartfordgrammarschool.org.uk
+136361,891,Nottinghamshire,4084,Redhill Academy,Academy converter,Secondary,Has a sixth form,1348,1577,Redhill Road,Nottingham,NG5 8GX,01159261481,http://www.theredhillacademy.org.uk/
+136366,878,Devon,5400,Colyton Grammar School,Academy converter,Secondary,Has a sixth form,1085,1071,Whitwell Lane,Colyton,EX24 6HN,01297552327,http://www.colytongrammar.com
+136367,878,Devon,4110,Kingsbridge Academy,Academy converter,Secondary,Has a sixth form,1407,1248,Balkwill Road,Kingsbridge,TQ7 1PL,01548852641,http://www.kingsbridgecollege.org.uk/
+136368,839,"Bournemouth, Christchurch and Poole",5403,Parkstone Grammar School,Academy converter,Secondary,Has a sixth form,1300,1248,Sopers Lane,Poole,BH17 7EP,01202605605,http://www.parkstone.poole.sch.uk/
+136369,303,Bexley,4000,Bexley Grammar School,Academy converter,Secondary,Has a sixth form,1357,1502,Danson Lane,Welling,DA16 2BL,02083048538,http://www.bexleygs.co.uk/
+136377,358,Trafford,5400,Wellington School,Academy converter,Secondary,Has a sixth form,1442,1507,Wellington Road,Altrincham,WA15 7RH,01619284157,https://www.wellington-school.co.uk/
+136378,358,Trafford,4016,Wellacre Technology Academy,Academy converter,Secondary,Does not have a sixth form,1032,718,Irlam Road,Manchester,M41 6AP,01617485011,http://www.wellacre.org/
+136379,886,Kent,4092,Highworth Grammar School,Academy converter,Secondary,Has a sixth form,1227,1543,Maidstone Road,Ashford,TN24 8UD,01233624910,http://www.highworth.kent.sch.uk/
+136381,888,Lancashire,5402,Lancaster Girls' Grammar School,Academy converter,Secondary,Has a sixth form,1065,997,Regent Street,Lancaster,LA1 1SF,01524581661,http://www.lggs.org.uk
+136382,886,Kent,5462,Chatham & Clarendon Grammar School,Academy converter,Secondary,Has a sixth form,1600,1388,Chatham Street,Ramsgate,CT11 7PS,01843591075,http://www.ccgrammarschool.co.uk
+136383,908,Cornwall,4154,Bodmin College,Academy converter,Secondary,Has a sixth form,1550,1438,Lostwithiel Road,Bodmin,PL31 1DD,0120872114,http://www.bodmincollege.co.uk
+136386,393,South Tyneside,4605,Whitburn Church of England Academy,Academy converter,Secondary,Has a sixth form,1265,1205,Whitburn,Sunderland,SR6 7EF,01915293712,www.whitburncofeacademy.org
+136388,880,Torbay,4116,Churston Ferrers Grammar School Academy,Academy converter,Secondary,Has a sixth form,982,1016,Greenway Road,Brixham,TQ5 0LN,01803842289,http://www.churstongrammar.com/
+136389,865,Wiltshire,5402,Lavington School,Academy converter,Secondary,Has a sixth form,1160,871,The Spring,Devizes,SN10 4EB,01380812352,http://www.lavington.wilts.sch.uk
+136390,888,Lancashire,5403,Clitheroe Royal Grammar School,Academy converter,Secondary,Has a sixth form,1613,1475,York Street,Clitheroe,BB7 2DJ,01200423118,http://www.crgs.org.uk
+136391,865,Wiltshire,5412,South Wilts Grammar School,Academy converter,Secondary,Has a sixth form,1022,1185,Stratford Road,Salisbury,SP1 3JJ,01722323326,http://www.swgs.wilts.sch.uk/
+136392,383,Leeds,4101,The Morley Academy,Academy converter,Secondary,Does not have a sixth form,1555,1422,Fountain Street,Leeds,LS27 0PD,01132532952,www.morley.leeds.sch.uk
+136394,384,Wakefield,4009,Outwood Academy City Fields,Academy converter,Secondary,Does not have a sixth form,780,900,Warmfield View,Wakefield,WF1 4SF,01924298752,www.cityfields.outwood.com
+136396,919,Hertfordshire,4101,The Broxbourne School,Academy converter,Secondary,Has a sixth form,1260,1415,Badgers Walk,Broxbourne,EN10 7FU,01992411060,http://www.broxbourne.herts.sch.uk
+136398,874,Peterborough,5404,The King's (The Cathedral) School,Academy converter,All-through,Has a sixth form,1150,1261,Park Road,Peterborough,PE1 2UE,01733751541,http://www.kings.peterborough.sch.uk/
+136399,884,"Herefordshire, County of",4428,John Kyrle High School and Sixth Form Centre Academy,Academy converter,Secondary,Has a sixth form,1460,1292,Ledbury Road,Ross-on-Wye,HR9 7ET,01989764358,http://www.jkhs.org.uk/
+136400,845,East Sussex,4611,The St Leonards Academy,Academy sponsor led,Secondary,Not applicable,1500,1322,"Edinburgh Campus,",St Leonards-on-Sea,TN38 8HH,01424448740,http://www.thestleonardsacademy.org.uk/
+136401,845,East Sussex,4612,The Hastings Academy,Academy sponsor led,Secondary,Not applicable,900,808,Rye Road,Hastings,TN35 5DN,01424711950,http://www.thehastingsacademy.org/
+136405,884,"Herefordshire, County of",4046,Wigmore School,Academy converter,Secondary,Has a sixth form,450,463,Ford Street,Leominster,HR6 9UW,01568770323,http://www.wigmoreschool.org.uk/
+136406,330,Birmingham,5411,"Ninestiles, an Academy",Academy converter,Secondary,Has a sixth form,1500,1488,Hartfield Crescent,Birmingham,B27 7QG,01216281311,www.ninestiles.org.uk
+136411,344,Wirral,4798,Birkenhead Park School,Academy sponsor led,Secondary,Not applicable,750,767,Park Road South,Birkenhead,CH43 4UY,01516521574,http://www.birkenheadparkschool.com/
+136412,881,Essex,5410,Chelmsford County High School for Girls,Academy converter,Secondary,Has a sixth form,1285,1236,Broomfield Road,Chelmsford,CM1 1RW,01245352592,http://www.cchs.co.uk/
+136414,860,Staffordshire,4176,The de Ferrers Academy,Academy converter,Secondary,Has a sixth form,2564,2438,St Mary's Drive,Burton-on-Trent,DE13 0LL,01283247700,http://www.deferrers.com/
+136415,925,Lincolnshire,5415,William Farr CofE Comprehensive School,Academy converter,Secondary,Has a sixth form,1496,1479,Lincoln Road,Lincoln,LN2 3JB,01673866900,http://www.williamfarr.lincs.sch.uk/
+136416,935,Suffolk,4504,Debenham High School,Academy converter,Secondary,Does not have a sixth form,625,699,Gracechurch Street,Stowmarket,IP14 6BL,01728860213,http://www.debenhamhighschool.suffolk.sch.uk/
+136417,886,Kent,5443,Tonbridge Grammar School,Academy converter,Secondary,Has a sixth form,1260,1164,Deakin Leas,Tonbridge,TN9 2JR,01732365125,http://www.tgs.kent.sch.uk
+136418,302,Barnet,4215,The Compton School,Academy converter,Secondary,Has a sixth form,1350,1352,Summers Lane,London,N12 0QG,02083681783,http://www.thecompton.org.uk
+136419,825,Buckinghamshire,4504,Dr Challoner's Grammar School,Academy converter,Secondary,Has a sixth form,1356,1368,Chesham Road,Amersham,HP6 5HA,01494787500,www.challoners.com
+136420,871,Slough,5408,Upton Court Grammar School,Academy converter,Secondary,Has a sixth form,1115,1166,Lascelles Road,Slough,SL3 7PR,01753522892,https://www.uptoncourtgrammar.org.uk/
+136421,342,St. Helens,4803,Hope Academy,Academy sponsor led,Secondary,Does not have a sixth form,1350,1288,Ashton Road,Newton-le-Willows,WA12 0AQ,01744671930,http://www.hopeacademy.org.uk/
+136442,873,Cambridgeshire,5416,Linton Village College,Academy converter,Secondary,Does not have a sixth form,918,803,Cambridge Road,Cambridge,CB21 4JB,01223891233,www.lvc.org
+136443,882,Southend-on-Sea,5446,Southend High School for Boys,Academy converter,Secondary,Has a sixth form,1060,1325,Prittlewell Chase,Southend-on-Sea,SS0 0RG,01702606200,www.shsb.org.uk
+136444,882,Southend-on-Sea,5428,Southend High School for Girls,Academy converter,Secondary,Has a sixth form,1269,1253,Southchurch Boulevard,Southend-on-Sea,SS2 4UZ,01702588852,https://www.shsg.org/
+136448,870,Reading,5413,Kendrick School,Academy converter,Secondary,Has a sixth form,920,934,London Road,Reading,RG1 5BN,01189015859,http://www.kendrick.reading.sch.uk/
+136449,870,Reading,5401,Reading School,Academy converter,Secondary,Has a sixth form,1094,1129,Erleigh Road,Reading,RG1 5LW,01189015600,http://www.reading-school.co.uk/
+136450,208,Lambeth,4322,Platanos College,Academy converter,Secondary,Has a sixth form,1000,916,Clapham Road,London,SW9 0AL,07971083782,http://www.platanoscollege.com/
+136451,840,County Durham,4215,The Academy at Shotton Hall,Academy converter,Secondary,Does not have a sixth form,1150,1164,Passfield Way,Peterlee,SR8 1AU,01915180222,www.shottonhallacademy.co.uk
+136453,935,Suffolk,4606,Ipswich Academy,Academy sponsor led,Secondary,Has a sixth form,1230,1006,Braziers Wood Road,Ipswich,IP3 0SP,01473550040,http://ipswichacademy.paradigmtrust.org
+136454,826,Milton Keynes,4703,Oakgrove School,Academy converter,All-through,Has a sixth form,2132,2505,Venturer Gate,Milton Keynes,MK10 9JQ,01908545300,http://www.oakgrove.school
+136455,886,Kent,4046,Weald of Kent Grammar School,Academy converter,Secondary,Has a sixth form,2475,1902,Tudeley Lane,Tonbridge,TN9 2JP,01732373500,http://www.wealdgs.org
+136456,887,Medway,4199,Rainham School for Girls,Academy converter,Secondary,Has a sixth form,1558,1625,Derwent Way,Gillingham,ME8 0BX,01634362746,http://www.rainhamgirls-tkat.org/
+136458,358,Trafford,5404,Altrincham Grammar School for Boys,Academy converter,Secondary,Has a sixth form,1231,1421,Marlborough Road,Altrincham,WA14 2RS,01619280858,www.agsb.co.uk
+136459,937,Warwickshire,4112,The Polesworth School,Academy converter,Secondary,Has a sixth form,1541,1451,Dordon Road,Tamworth,B78 1QT,01827702205,http://www.thepolesworthschool.com
+136460,861,Stoke-on-Trent,5901,St Joseph's College,Academy converter,Secondary,Has a sixth form,1115,1132,London Road,Stoke-on-Trent,ST4 5NT,01782848008,http://stjosephstrentvale.com/
+136462,384,Wakefield,4023,Ossett Academy and Sixth Form College,Academy converter,Secondary,Has a sixth form,2000,1728,Storrs Hill Road,Ossett,WF5 0DG,01924232820,https://ossett.accordmat.org/
+136463,873,Cambridgeshire,5406,Comberton Village College,Academy converter,Secondary,Has a sixth form,1700,1962,West Street,Cambridge,CB23 7DU,01223262503,http://www.combertonvc.org
+136464,305,Bromley,5401,Orion Coopers,Academy converter,Secondary,Has a sixth form,1629,1318,Hawkwood Lane,Chislehurst,BR7 5PS,02084673263,http://www.orioncoopers.org.uk
+136465,886,Kent,5448,Herne Bay High School,Academy converter,Secondary,Has a sixth form,1494,1545,Bullockstone Road,Herne Bay,CT6 7NS,01227361221,http://www.hernebayhigh.org
+136466,305,Bromley,4604,Bishop Justus CofE School,Academy converter,Secondary,Has a sixth form,1355,1171,Magpie Hall Lane,Bromley,BR2 8HZ,02083158130,www.bishopjustus.bromley.sch.uk
+136467,305,Bromley,5408,Chislehurst School for Girls,Academy converter,Secondary,Has a sixth form,1344,1165,Beaverwood Road,Chislehurst,BR7 6HE,02083003156,http://www.chislehurstschoolforgirls.co.uk/
+136468,826,Milton Keynes,5410,Denbigh School,Academy converter,Secondary,Has a sixth form,1700,1784,Burchard Crescent,Milton Keynes,MK5 6EX,01908505030,http://www.denbigh.net
+136469,885,Worcestershire,5403,Prince Henry's High School,Academy converter,Secondary,Has a sixth form,1307,1282,Victoria Avenue,Evesham,WR11 4QH,01386765588,http://www.princehenrys.worcs.sch.uk
+136470,822,Bedford,5402,Sharnbrook Academy,Academy converter,Secondary,Has a sixth form,1950,1685,Odell Road,Bedford,MK44 1JL,01234782211,https://sharnbrook.academy/
+136471,822,Bedford,5404,Lincroft Academy,Academy converter,Secondary,Does not have a sixth form,1000,931,Station Road,Bedford,MK43 7RE,01234822147,http://www.lincroft.academy
+136474,916,Gloucestershire,5408,Balcarras School,Academy converter,Secondary,Has a sixth form,1359,1429,East End Road,Cheltenham,GL53 8QF,01242515881,http://www.balcarras.gloucs.sch.uk/
+136479,925,Lincolnshire,4017,Charles Read Academy,Academy converter,Secondary,Does not have a sixth form,275,267,Bourne Road,Grantham,NG33 4NT,01476550333,www.charlesreadacademy.co.uk
+136481,926,Norfolk,5400,Wymondham College,Academy converter,Secondary,Has a sixth form,1258,1441,Golf Links Road,Wymondham,NR18 9SZ,01953609000,http://www.wymondhamcollege.org
+136482,919,Hertfordshire,5427,Hockerill Anglo-European College,Academy converter,Secondary,Has a sixth form,728,926,Dunmow Road,Bishop's Stortford,CM23 5HX,01279658451,www.hockerill.com
+136483,800,Bath and North East Somerset,5401,Oldfield School,Academy converter,Secondary,Has a sixth form,1096,1275,Kelston Road,Bath,BA1 9AB,01225423583,http://oldfieldschool.com/
+136484,825,Buckinghamshire,5404,"The Royal Grammar School, High Wycombe",Academy converter,Secondary,Has a sixth form,1371,1409,Amersham Road,High Wycombe,HP13 6QT,01494524955,www.rgshw.com
+136488,941,West Northamptonshire,4004,Sponne School,Academy converter,Secondary,Has a sixth form,1373,1422,Brackley Road,Towcester,NN12 6DJ,01327350284,http://www.sponne.org.uk
+136489,941,West Northamptonshire,4042,Guilsborough Academy,Academy converter,Secondary,Has a sixth form,1412,1260,West Haddon Road,Northampton,NN6 8QE,01604740641,http://www.guilsborough.northants.sch.uk
+136490,882,Southend-on-Sea,5423,Westcliff High School for Girls,Academy converter,Secondary,Has a sixth form,1224,1342,Kenilworth Gardens,Westcliff-on-Sea,SS0 0BS,01702476026,http://www.whsg.info
+136491,925,Lincolnshire,4514,De Aston School,Academy converter,Secondary,Has a sixth form,1282,998,Willingham Road,Market Rasen,LN8 3RF,01673843415,http://www.de-aston.lincs.sch.uk/
+136494,878,Devon,5402,Teign School,Academy converter,Secondary,Has a sixth form,1353,1077,Chudleigh Road,Newton Abbot,TQ12 3JG,01626366969,www.teignschool.org.uk
+136495,878,Devon,4120,"Teignmouth Community School, Exeter Road",Academy converter,Secondary,Has a sixth form,1200,830,Exeter Road,Teignmouth,TQ14 9HZ,01626774091,https://www.teignmouthsecondary.co.uk/
+136496,879,Plymouth,5406,Devonport High School for Boys,Academy converter,Secondary,Has a sixth form,1160,1268,Paradise Road,Plymouth,PL1 5QP,01752208787,http://www.dhsb.org
+136497,815,North Yorkshire,4200,Harrogate Grammar School,Academy converter,Secondary,Has a sixth form,2100,2070,Arthurs Avenue,Harrogate,HG2 0DZ,01423531127,http://www.harrogategrammar.co.uk/
+136498,358,Trafford,4029,Sale Grammar School,Academy converter,Secondary,Has a sixth form,1341,1350,Marsland Road,Sale,M33 3NH,01619733217,http://www.salegrammar.co.uk/
+136500,865,Wiltshire,5413,Bishop Wordsworth's Church of England Grammar School,Academy converter,Secondary,Has a sixth form,1200,1188,Exeter Street,Salisbury,SP1 2ED,01722333851,http://www.bishopwordsworths.org.uk/
+136501,886,Kent,5428,Sir Roger Manwood's School,Academy converter,Secondary,Has a sixth form,1070,1016,Manwood Road,Sandwich,CT13 9JX,01304610200,http://www.manwoods.co.uk
+136502,382,Kirklees,4801,North Huddersfield Trust School,Foundation school,Secondary,Does not have a sixth form,900,1039,Woodhouse Hall Road,Huddersfield,HD2 1DJ,01484452100,http://www.nhtschool.co.uk/
+136505,830,Derbyshire,5401,The Ecclesbourne School,Academy converter,Secondary,Has a sixth form,1603,1576,Wirksworth Road,Belper,DE56 4GS,01332840645,http://www.ecclesbourne.derbyshire.sch.uk/
+136506,880,Torbay,4114,Torquay Girls' Grammar School,Academy converter,Secondary,Has a sixth form,1200,1021,30 Shiphay Lane,Torquay,TQ2 7DY,01803613215,www.tggsacademy.org
+136515,926,Norfolk,4081,Springwood High School,Academy converter,Secondary,Has a sixth form,1740,1957,Queensway,King's Lynn,PE30 4AW,01553773393,http://www.springwoodhighschool.co.uk
+136516,894,Telford and Wrekin,4364,Newport Girls' High School Academy,Academy converter,Secondary,Has a sixth form,720,836,Wellington Road,Newport,TF10 7HL,01952797550,www.nghs.org.uk
+136517,305,Bromley,5403,Ravens Wood School,Academy converter,Secondary,Has a sixth form,1439,1592,Oakley Road,Bromley,BR2 8HP,01689856050,http://www.ravenswood.bromley.sch.uk
+136519,312,Hillingdon,5401,Haydon School,Academy converter,Secondary,Has a sixth form,2040,1549,Wiltshire Lane,Pinner,HA5 2LX,02084290005,http://www.haydonschool.com/
+136521,871,Slough,5405,Langley Grammar School,Academy converter,Secondary,Has a sixth form,1270,1274,Reddington Drive,Langley,SL3 7QS,01753598300,http://www.lgs.slough.sch.uk/
+136522,313,Hounslow,4029,Cranford Community College,Academy converter,Secondary,Has a sixth form,1380,1554,High Street,Hounslow,TW5 9PD,02088972001,http://www.cranford.hounslow.sch.uk/
+136524,908,Cornwall,4158,Camborne Science and International Academy,Academy converter,Secondary,Has a sixth form,1625,1783,Cranberry Road,Camborne,TR14 7PP,01209712280,http://www.cambornescience.co.uk/
+136525,841,Darlington,4221,Hurworth School,Academy converter,Secondary,Does not have a sixth form,635,645,Croft Road,Darlington,DL2 2JG,01325720424,hurworth.nalp.org.uk
+136526,943,Westmorland and Furness,5404,The Queen Katherine School,Academy converter,Secondary,Has a sixth form,1465,917,Appleby Road,Kendal,LA9 6PJ,01539743900,http://www.qks.org.uk
+136527,916,Gloucestershire,5420,Cirencester Deer Park School,Academy converter,Secondary,Does not have a sixth form,1045,1017,Stroud Road,Cirencester,GL7 1XB,01285653447,http://www.deerparkschool.net
+136529,936,Surrey,4459,Sunbury Manor School,Academy converter,Secondary,Does not have a sixth form,1350,943,Nursery Road,Sunbury-on-Thames,TW16 6LF,01932784258,http://www.sunburymanor.surrey.sch.uk
+136530,857,Rutland,5406,Catmose College,Academy converter,Secondary,Does not have a sixth form,1200,1121,Huntsmans Drive,Oakham,LE15 6RP,01572770066,http://www.catmosecollege.com
+136531,936,Surrey,4151,Weydon School,Academy converter,Secondary,Does not have a sixth form,1650,1666,Weydon Lane,Farnham,GU9 8UG,01252725052,http://www.weydonschool.surrey.sch.uk/
+136533,908,Cornwall,4165,Newquay Tretherras,Academy converter,Secondary,Has a sixth form,1634,1653,Trevenson Road,Newquay,TR7 3BH,01637872080,http://www.tretherras.net
+136534,936,Surrey,5404,Glyn School,Academy converter,Secondary,Has a sixth form,1680,1692,The Kingsway,Epsom,KT17 1NB,02087164949,http://www.glynschool.org/
+136538,303,Bexley,4603,"Trinity Church of England School, Belvedere",Academy converter,Secondary,Has a sixth form,900,1051,Erith Road,Belvedere,DA17 6HT,01322441371,http://www.trinity.bexley.sch.uk/
+136540,305,Bromley,5413,The Ravensbourne School,Academy converter,Secondary,Has a sixth form,1330,1531,Hayes Lane,Bromley,BR2 9EH,02084600083,http://www.ravensbourne.info
+136543,896,Cheshire West and Chester,4623,The Bishops' Blue Coat Church of England High School,Academy converter,Secondary,Has a sixth form,1200,1203,Vaughans Lane,Chester,CH3 5XF,01244313806,http://www.bishopschester.co.uk
+136544,816,York,4602,Manor Church of England Academy,Academy converter,Secondary,Does not have a sixth form,1086,1141,Millfield Lane,York,YO26 6PA,01904798722,https://www.mce.hlt.academy/
+136545,305,Bromley,5409,Charles Darwin School,Academy converter,Secondary,Has a sixth form,1356,1314,Jail Lane,Westerham,TN16 3AU,01959574043,http://www.cdarwin.com
+136548,830,Derbyshire,4196,Brookfield Community School,Academy converter,Secondary,Has a sixth form,1110,1168,Chatsworth Road,Chesterfield,S40 3NS,01246568115,http://www.brookfieldcs.org.uk
+136551,305,Bromley,5405,Newstead Wood School,Academy converter,Secondary,Has a sixth form,955,1262,Avebury Road,Orpington,BR6 9SA,01689853626,http://www.newsteadwood.co.uk/
+136552,822,Bedford,4000,Goldington Academy,Academy converter,Secondary,Does not have a sixth form,750,942,Haylands Way,Bedford,MK41 9BX,01234261516,http://www.goldington.beds.sch.uk
+136554,919,Hertfordshire,5407,Dame Alice Owen's School,Academy converter,Secondary,Has a sixth form,1416,1468,Dugdale Hill Lane,Potters Bar,EN6 2DU,01707643441,http://www.damealiceowens.herts.sch.uk
+136555,881,Essex,4001,Debden Park High School,Academy converter,Secondary,Has a sixth form,1120,1050,Willingale Road,Loughton,IG10 2BQ,02085082979,http://www.debden-tkat.org
+136556,879,Plymouth,4178,Plympton Academy,Academy converter,Secondary,Has a sixth form,1350,1078,Moorland Road,Plymouth,PL7 2RS,03333602220,www.plympton.academy
+136557,879,Plymouth,4179,Hele's School,Academy converter,Secondary,Has a sixth form,1349,1393,Seymour Road,Plymouth,PL7 4LT,01752337193,http://www.heles.plymouth.sch.uk
+136558,879,Plymouth,4181,Coombe Dean School,Academy converter,Secondary,Has a sixth form,1180,1003,Charnhill Way,Plymouth,PL9 8ES,01752406961,http://www.coombedean.co.uk
+136559,823,Central Bedfordshire,4003,Redborne Upper School and Community College,Academy converter,Secondary,Has a sixth form,1418,1592,Flitwick Road,Bedford,MK45 2NU,01525404462,http://redbornecommunitycollege.com
+136567,908,Cornwall,4166,Penair School,Academy converter,Secondary,Does not have a sixth form,1320,1239,St Clement,Truro,TR1 1TN,01872274737,http://www.penair.cornwall.sch.uk
+136568,879,Plymouth,4180,Plymstock School,Academy converter,Secondary,Has a sixth form,1680,1607,Church Road,Plymouth,PL9 9AZ,01752402679,http://www.plymstockschool.org.uk/
+136569,878,Devon,4108,South Dartmoor Community College,Academy converter,Secondary,Has a sixth form,1708,795,Balland Lane,Ashburton,TQ13 7EW,01364652230,http://www.southdartmoor.devon.sch.uk/
+136570,886,Kent,5449,Queen Elizabeth's Grammar School,Academy converter,Secondary,Has a sixth form,1000,1101,Abbey Place,Faversham,ME13 7BQ,01795533132,http://www.queenelizabeths.kent.sch.uk
+136571,886,Kent,4172,Hartsdown Academy,Academy converter,Secondary,Has a sixth form,1175,837,George V Avenue,Margate,CT9 5RE,01843227957,http://hartsdown.org/
+136572,908,Cornwall,4162,The Roseland Academy,Academy converter,Secondary,Does not have a sixth form,655,662,Tregony,Truro,TR2 5SE,01872530675,www.theroseland.co.uk
+136573,908,Cornwall,4156,Penrice Academy,Academy converter,Secondary,Does not have a sixth form,1440,1422,Charlestown Road,St Austell,PL25 3NR,0172672163,www.penriceacademy.org
+136574,839,"Bournemouth, Christchurch and Poole",5410,Corfe Hills School,Academy converter,Secondary,Has a sixth form,1716,931,Higher Blandford Road,Broadstone,BH18 9BG,01202006666,http://www.corfehills.net/
+136575,908,Cornwall,4143,Saltash Community School,Academy converter,Secondary,Has a sixth form,1372,1149,Wearde Road,Saltash,PL12 4AY,01752843715,http://saltash.net/
+136576,311,Havering,4003,The Brittons Academy,Academy converter,Secondary,Does not have a sixth form,1150,711,Ford Lane,Rainham,RM13 7BB,01708630002,http://www.brittons.havering.sch.uk/
+136577,881,Essex,5403,The King John School,Academy converter,Secondary,Has a sixth form,2000,2108,Shipwrights Drive,Benfleet,SS7 1RQ,01702558284,http://www.thekjs.essex.sch.uk
+136578,916,Gloucestershire,5404,The Crypt School,Academy converter,Secondary,Has a sixth form,800,1093,Podsmead Road,Gloucester,GL2 5AE,01452530291,http://www.cryptschool.org
+136579,881,Essex,5418,The Appleton School,Academy converter,Secondary,Has a sixth form,1500,1561,Croft Road,Benfleet,SS7 5RN,01268794215,http://www.theappletonschool.org
+136580,873,Cambridgeshire,4007,Swavesey Village College,Academy converter,Secondary,Does not have a sixth form,1350,1246,Gibraltar Lane,Cambridge,CB24 4RS,01954230366,http://www.swaveseyvc.co.uk
+136581,886,Kent,4249,Valley Park School,Academy converter,Secondary,Has a sixth form,1157,1595,Huntsman Lane,Maidstone,ME14 5DT,01622679421,http://www.valleypark.viat.org.uk/
+136582,886,Kent,4058,Invicta Grammar School,Academy converter,Secondary,Has a sixth form,1319,1645,Huntsman Lane,Maidstone,ME14 5DS,01622755856,http://www.invicta.viat.org.uk
+136583,886,Kent,4196,Towers School and Sixth Form Centre,Academy converter,Secondary,Has a sixth form,1625,1559,Faversham Road,Ashford,TN24 9AL,01233634171,www.towers.kent.sch.uk
+136584,886,Kent,4120,King Ethelbert School,Academy converter,Secondary,Has a sixth form,870,794,Canterbury Road,Birchington,CT7 9BL,01843831999,http://www.kingethelbert.com/
+136585,886,Kent,5460,Dane Court Grammar School,Academy converter,Secondary,Has a sixth form,1154,1227,Broadstairs Road,Broadstairs,CT10 2RT,01843864941,http://danecourt.kent.sch.uk/
+136586,305,Bromley,5402,Langley Park School for Boys,Academy converter,Secondary,Has a sixth form,1676,1820,South Eden Park Road,Beckenham,BR3 3BP,02086394700,http://www.lpsb.org.uk
+136587,937,Warwickshire,4241,Ashlawn School,Academy converter,Secondary,Has a sixth form,1643,1558,Ashlawn Road,Rugby,CV22 5ET,01788573425,http://www.ashlawn.org.uk
+136588,879,Plymouth,4152,Devonport High School for Girls,Academy converter,Secondary,Has a sixth form,840,916,Lyndhurst Road,Plymouth,PL2 3DL,01752705024,http://www.dhsg.co.uk
+136589,330,Birmingham,4108,Bartley Green School,Academy converter,Secondary,Does not have a sixth form,955,928,Adams Hill,Birmingham,B32 3QJ,01214769246,https://www.bartleygreenschool.co.uk/
+136590,330,Birmingham,5414,Kings Norton Girls' School,Academy converter,Secondary,Has a sixth form,1075,1083,Selly Oak Road,Birmingham,B30 1HW,01216751305,http://www.kngs.co.uk/
+136592,330,Birmingham,4060,King Edward VI Lordswood School for Girls,Academy converter,Secondary,Has a sixth form,1070,968,Knightlow Road,Birmingham,B17 8QB,01214292838,https://lsg.kevibham.org
+136593,357,Tameside,5402,Fairfield High School for Girls,Academy converter,Secondary,Does not have a sixth form,975,991,Fairfield Avenue,Manchester,M43 6AB,01613701488,http://www.fairfieldhighschool.co.uk
+136594,887,Medway,4068,Holcombe Grammar School,Academy converter,Secondary,Has a sixth form,1000,1036,Holcombe,Chatham,ME4 6JB,03333602130,http://www.holcombegrammar.org.uk
+136595,937,Warwickshire,5406,Rugby High School,Academy converter,Secondary,Has a sixth form,900,929,Longrood Road,Rugby,CV22 7RE,01788810518,http://www.rugbyhighschool.co.uk
+136600,311,Havering,5402,The Coopers' Company and Coborn School,Academy converter,Secondary,Has a sixth form,1550,1550,St Mary's Lane,Upminster,RM14 3HS,01708250500,http://www.cooperscoborn.org.uk/
+136603,886,Kent,5464,Bennett Memorial Diocesan School,Academy converter,Secondary,Has a sixth form,1452,1892,Culverden Down,Tunbridge Wells,TN4 9SH,01892521595,https://www.bennettmemorial.co.uk/
+136604,381,Calderdale,5406,Brighouse High School,Academy converter,Secondary,Has a sixth form,1430,1302,Finkil Street,Brighouse,HD6 2NY,01484710408,http://www.brighouse.calderdale.sch.uk
+136605,881,Essex,5427,William de Ferrers School,Academy converter,Secondary,Has a sixth form,2076,1247,Trinity Square,Chelmsford,CM3 5JU,01245326326,http://www.wdf.school
+136606,919,Hertfordshire,5400,Rickmansworth School,Academy converter,Secondary,Has a sixth form,1575,1550,Scots Hill,Rickmansworth,WD3 3AQ,01923773296,http://www.rickmansworth.herts.sch.uk/
+136608,919,Hertfordshire,4016,The Knights Templar School,Academy converter,Secondary,Has a sixth form,1330,1414,Park Street,Baldock,SG7 6DZ,01462620700,https://kts.school/
+136609,919,Hertfordshire,4197,Sandringham School,Academy converter,Secondary,Has a sixth form,1278,1817,The Ridgeway,St Albans,AL4 9NX,01727799560,http://www.sandringham.herts.sch.uk/
+136610,873,Cambridgeshire,5415,Soham Village College,Academy converter,Secondary,Does not have a sixth form,1350,1432,Sand Street,Ely,CB7 5AA,01353724100,http://www.sohamvc.org/
+136611,865,Wiltshire,4066,The Corsham School,Academy converter,Secondary,Has a sixth form,1536,1360,The Tynings,Corsham,SN13 9DF,01249713284,http://www.corsham.wilts.sch.uk
+136612,878,Devon,4012,Exmouth Community College,Academy converter,Secondary,Has a sixth form,2650,2103,Gipsy Lane,Exmouth,EX8 3AF,01395264761,http://exmouthcollege.devon.sch.uk/
+136613,384,Wakefield,4026,Airedale Academy,Academy converter,Secondary,Has a sixth form,1250,1063,Crewe Road,Castleford,WF10 3JU,01977664555,http://www.airedaleacademy.com/
+136614,908,Cornwall,4163,Pool Academy,Academy converter,Secondary,Does not have a sixth form,1050,681,Church Road,Redruth,TR15 3PZ,01209712220,http://poolacademy.co.uk/
+136615,314,Kingston upon Thames,4010,The Tiffin Girls' School,Academy converter,Secondary,Has a sixth form,1001,1256,Richmond Road,Kingston upon Thames,KT2 5PL,02085460773,http://www.tiffingirls.org
+136616,333,Sandwell,4024,Wood Green Academy,Academy converter,Secondary,Has a sixth form,1530,1522,Wood Green Road,Wednesbury,WS10 9QU,01215564131,www.woodgreenacademy.co.uk
+136617,816,York,4500,"Archbishop Holgate's School, A Church of England Academy",Academy converter,Secondary,Has a sixth form,1900,1818,Hull Road,York,YO10 5ZA,01904411341,http://www.archbishopholgates.academy
+136618,332,Dudley,5404,Windsor High School and Sixth Form,Academy converter,Secondary,Has a sixth form,1700,1760,Richmond Street,Halesowen,B63 4BB,01215501452,http://www.windsorhighschool.org.uk
+136620,335,Walsall,5402,Shire Oak Academy,Academy converter,Secondary,Has a sixth form,1491,1297,Lichfield Road,Walsall,WS9 9PA,01543452518,http://www.shireoakacademy.co.uk/
+136621,319,Sutton,5400,Wilson's School,Academy converter,Secondary,Has a sixth form,1327,1312,Mollison Drive,Wallington,SM6 9JW,02087732931,www.wilsons.school
+136622,937,Warwickshire,5407,Alcester Grammar School,Academy converter,Secondary,Has a sixth form,1290,1294,Birmingham Road,Alcester,B49 5ED,01789762494,http://www.alcestergs.co.uk/
+136623,916,Gloucestershire,5412,Chosen Hill School,Academy converter,Secondary,Has a sixth form,1490,1292,Brookfield Road,Gloucester,GL3 2PL,01452713488,http://www.chosen-hill.gloucs.sch.uk/
+136624,925,Lincolnshire,4019,Walton Academy,Academy converter,Secondary,Has a sixth form,900,903,Harlaxton Road,Grantham,NG31 7JR,01476563251,https://www.walton-ac.org.uk
+136625,881,Essex,5426,Davenant Foundation School,Academy converter,Secondary,Has a sixth form,1170,1239,Chester Road,Loughton,IG10 2LD,02085080404,http://www.davenantschool.co.uk/
+136626,879,Plymouth,4190,Stoke Damerel Community College,Academy converter,Secondary,Has a sixth form,1680,1284,Somerset Place,Plymouth,PL3 4BD,01752556065,http://www.sdcc.net
+136628,891,Nottinghamshire,4328,The West Bridgford School,Academy converter,Secondary,Has a sixth form,1332,1780,Loughborough Road,Nottingham,NG2 7FA,01159744488,http://www.wbs.school
+136629,857,Rutland,5404,Uppingham Community College,Academy converter,Secondary,Does not have a sixth form,915,919,London Road,Uppingham,LE15 9TJ,01572823631,http://www.uppinghamcollege.org.uk/
+136631,312,Hillingdon,5410,Swakeleys School for Girls,Academy converter,Secondary,Has a sixth form,1174,1398,Clifton Gardens,Uxbridge,UB10 0EJ,01895251962,http://swakeleys.hillingdon.sch.uk/
+136632,865,Wiltshire,5404,Sheldon School,Academy converter,Secondary,Has a sixth form,1800,1558,Hardenhuish Lane,Chippenham,SN14 6HJ,01249766020,http://www.sheldonschool.co.uk
+136633,384,Wakefield,4015,Castleford Academy,Academy converter,Secondary,Does not have a sixth form,1500,1477,Ferrybridge Road,Castleford,WF10 4JQ,01977605060,http://www.castlefordacademy.com
+136634,831,Derby,5412,West Park School,Academy converter,Secondary,Does not have a sixth form,1390,1463,West Road,Derby,DE21 7BT,01332662337,http://www.westpark.derby.sch.uk/
+136636,873,Cambridgeshire,4027,Parkside Community College,Academy converter,Secondary,Does not have a sixth form,660,694,Parkside,Cambridge,CB1 1EH,01223712600,https://www.parksidecc.org.uk/
+136637,872,Wokingham,4053,Maiden Erlegh School,Academy converter,Secondary,Has a sixth form,1788,1872,Silverdale Rd,Reading,RG6 7HS,01189262467,http://maidenerleghschool.co.uk/
+136638,878,Devon,4009,Clyst Vale Community College,Academy converter,Secondary,Has a sixth form,1124,936,Station Road,Exeter,EX5 3AJ,01392461407,http://www.clystvale.org/
+136639,933,Somerset,4355,Kingsmead Academy,Academy converter,Secondary,Does not have a sixth form,1050,879,Wiveliscombe,Taunton,TA4 2NE,01984623483,http://www.kingsmead-school.com/
+136640,850,Hampshire,4015,The Mountbatten School,Academy converter,Secondary,Does not have a sixth form,1424,1458,Whitenap Lane,Romsey,SO51 5SY,01794502502,http://www.mountbatten.school
+136642,881,Essex,5411,"King Edward VI Grammar School, Chelmsford",Academy converter,Secondary,Has a sixth form,1142,1138,Broomfield Road,Chelmsford,CM1 3SX,01245353510,www.kegs.org.uk
+136643,850,Hampshire,5407,Bohunt School,Academy converter,Secondary,Has a sixth form,1805,1870,Longmoor Road,Liphook,GU30 7NY,01428724324,http://www.bohunt.hants.sch.uk/
+136644,305,Bromley,5407,Hayes School,Academy converter,Secondary,Has a sixth form,1602,1771,West Common Road,Bromley,BR2 7DB,02084622767,http://www.hayes.bromley.sch.uk/
+136645,896,Cheshire West and Chester,4149,Christleton High School,Academy converter,Secondary,Has a sixth form,1330,1386,Village Road,Chester,CH3 7AD,01244335843,http://www.christletonhigh.co.uk/
+136646,878,Devon,4003,Queen Elizabeth's,Academy converter,Secondary,Has a sixth form,1650,1138,Western Road,Crediton,EX17 3LU,01363773401,https://www.qe.devon.sch.uk
+136647,869,West Berkshire,4042,Kennet School,Academy converter,Secondary,Has a sixth form,1881,1814,Stoney Lane,Thatcham,RG19 4LL,01635862121,www.kennetschool.co.uk
+136649,839,"Bournemouth, Christchurch and Poole",4177,Twynham School,Academy converter,Secondary,Has a sixth form,1650,1703,Sopers Lane,Christchurch,BH23 1JF,01202486237,http://www.twynhamschool.com
+136650,873,Cambridgeshire,4031,Coleridge Community College,Academy converter,Secondary,Does not have a sixth form,600,571,Radegund Road,Cambridge,CB1 3RJ,01223712300,https://www.coleridgecc.org.uk/
+136651,821,Luton,4102,Challney High School for Boys,Academy converter,Secondary,Does not have a sixth form,1212,1201,Stoneygate Road,Luton,LU4 9TJ,01582599921,http://www.challneyboys.co.uk
+136652,850,Hampshire,5402,The Arnewood School,Academy converter,Secondary,Has a sixth form,1200,900,Gore Road,New Milton,BH25 6RS,01425625400,http://www.arnewood.hants.sch.uk
+136654,850,Hampshire,4127,Wildern School,Academy converter,Secondary,Does not have a sixth form,1900,1800,Wildern Lane,Southampton,SO30 4EJ,01489783473,https://www.wildern.org/
+136655,895,Cheshire East,4226,Congleton High School,Academy converter,Secondary,Has a sixth form,1236,1211,Box Lane,Congleton,CW12 4NS,01260730123,tlptrust.com
+136656,304,Brent,5400,Claremont High School,Academy converter,Secondary,Has a sixth form,1680,1657,Claremont Avenue,Harrow,HA3 0UH,02082044442,www.claremont-high.org.uk
+136657,850,Hampshire,5403,Ringwood School Academy,Academy converter,Secondary,Has a sixth form,1591,1626,Parsonage Barn Lane,Ringwood,BH24 1SE,01425475000,http://www.ringwood.hants.sch.uk/
+136658,302,Barnet,4212,East Barnet School,Academy converter,Secondary,Has a sixth form,1445,1427,Chestnut Grove,Barnet,EN4 8PU,02083442100,www.eastbarnetschool.com
+136662,887,Medway,4530,Sir Joseph Williamson's Mathematical School,Academy converter,Secondary,Has a sixth form,1280,1528,Maidstone Road,Rochester,ME1 3EL,01634844008,http://www.sjwms.org.uk
+136663,311,Havering,5401,Abbs Cross Academy and Arts College,Academy converter,Secondary,Does not have a sixth form,888,887,Abbs Cross Lane,Hornchurch,RM12 4YB,01708440304,http://www.abbscross.net
+136664,815,North Yorkshire,4518,Skipton Girls' High School,Academy converter,Secondary,Has a sixth form,744,855,Gargrave Road,Skipton,BD23 1QL,01756707600,http://www.sghs.org.uk
+136666,916,Gloucestershire,4002,Denmark Road High School,Academy converter,Secondary,Has a sixth form,990,1013,Denmark Road,Gloucester,GL1 3JN,01452543335,http://www.denmarkroad.org/
+136667,811,East Riding of Yorkshire,4056,South Hunsley School and Sixth Form College,Academy converter,Secondary,Has a sixth form,1877,2106,East Dale Road,North Ferriby,HU14 3HS,01482631208,http://www.southhunsley.org.uk/
+136668,879,Plymouth,4187,Lipson Co-operative Academy,Academy converter,Secondary,Has a sixth form,1150,1096,Bernice Terrace,Plymouth,PL4 7PG,01752671318,http://www.lipsonco-operativeacademy.coop/
+136669,316,Newham,4031,Brampton Manor Academy,Academy converter,Secondary,Has a sixth form,2046,2914,Roman Road,London,E6 3SQ,02075400500,http://www.bramptonmanor.org/
+136671,943,Westmorland and Furness,5400,Kirkbie Kendal School,Academy converter,Secondary,Has a sixth form,1060,1041,Lound Road,Kendal,LA9 7EQ,01539727422,http://www.kirkbiekendal.cumbria.sch.uk/
