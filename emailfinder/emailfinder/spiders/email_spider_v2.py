@@ -56,7 +56,7 @@ class EmailBatchSpider(scrapy.Spider):
 
 # 1. Load your CSV (using the 'r' prefix for the path)
 os.makedirs("exports")
-input_file = r'C:\Marcelino\scraper\websites.csv'
+input_file = input("enter the path to the csv: ")
 base_name = os.path.basename(input_file)
 file_root, file_ext = os.path.splitext(base_name)
 df = pd.read_csv(input_file)
@@ -80,9 +80,9 @@ process.start() # The script stops here until crawling finishes
 spider_instance = crawler.spider
 
 def format_emails(url):
-    # Use the instance created during the crawl
     email_set = spider_instance.results.get(url, [])
-    return ", ".join(sorted(email_set))
+    # If the set has data, join them; otherwise, return "failed"
+    return ", ".join(sorted(email_set)) if email_set else "failed"
 
 df['discovered_emails'] = df['website'].apply(format_emails)
 
