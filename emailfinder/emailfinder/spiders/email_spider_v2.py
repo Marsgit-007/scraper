@@ -55,7 +55,8 @@ class EmailBatchSpider(scrapy.Spider):
 # --- Execution Logic ---
 
 # 1. Load your CSV (using the 'r' prefix for the path)
-os.makedirs("exports")
+if not os.path.exists("exports"):
+    os.makedirs("exports")
 input_file = input("enter the path to the csv: ")
 base_name = os.path.basename(input_file)
 file_root, file_ext = os.path.splitext(base_name)
